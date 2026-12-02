@@ -4,8 +4,12 @@
   abstract: true
   components:
   - type: XenomorphWatch
+  - type: XenomorphRadioJammer
   - type: FootstepModifier
-    footstepSoundCollection: null
+    footstepSoundCollection:
+      collection: FootstepXenomorph
+      params:
+        volume: -6
   - type: CombatMode
     combatToggleAction: ActionXenomorphCombatMode
   - type: XenomorphLineage
@@ -43,6 +47,8 @@
         type: XenoPheromonesBui
       enum.RadialSelectorUiKey.Key:
         type: TrackedRadialSelectorMenuBUI
+      enum.XenomorphHiveUiKey.Construction:
+        type: AttachedRadialSelectorMenuBUI
       enum.XenomorphConstructionUiKey.Key:
         type: AttachedRadialSelectorMenuBUI
   - type: GhostRole

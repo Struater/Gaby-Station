@@ -141,7 +141,7 @@ public sealed partial class XenomorphVanguardSystem : EntitySystem
             var along = Vector2.Dot(offset, direction);
             var across = Math.Abs(offset.X * direction.Y - offset.Y * direction.X);
             if (along < 0 || along > 3 || across > 0.6f || !_interaction.InRangeUnobstructed(ent.Owner, mob.Owner, range: 3.6f)) continue;
-            Hit(ent, mob, 45, 0.2f);
+            Hit(ent, mob, 25, 0.2f);
             if (++hits >= 4) break;
         }
         if (hits >= 2) Regen(ent);
@@ -197,7 +197,7 @@ public sealed partial class XenomorphVanguardSystem : EntitySystem
         {
             if (_actions.GetEvent(action) is not XenomorphLeapActionEvent) continue;
             _actions.SetToggled(action.Owner, active);
-            var delay = active ? TimeSpan.Zero : TimeSpan.FromSeconds(11) - (_timing.CurTime - Comp<XenomorphVanguardComponent>(uid).BlitzStarted);
+            var delay = active ? TimeSpan.Zero : TimeSpan.FromSeconds(3) - (_timing.CurTime - Comp<XenomorphVanguardComponent>(uid).BlitzStarted);
             if (delay < TimeSpan.Zero) delay = TimeSpan.Zero;
             _actions.SetUseDelay(action.Owner, delay);
             _actions.SetCooldown(action.Owner, delay);
@@ -218,7 +218,7 @@ public sealed partial class XenomorphVanguardSystem : EntitySystem
         foreach (var mob in _nearby)
         {
             if (!Victim(mob) || !_interaction.InRangeUnobstructed(ent.Owner, mob.Owner, range: 1.5f)) continue;
-            Hit(ent, mob, 40);
+            Hit(ent, mob, 30);
             hits++;
         }
         if (hits > 0)
@@ -245,7 +245,7 @@ public sealed partial class XenomorphVanguardSystem : EntitySystem
             if (!vanguard.SlashReady && !Comp<XenomorphLeapComponent>(uid).Leaping)
             {
                 vanguard.SlashReady = true;
-                vanguard.SlashAt = _timing.CurTime + TimeSpan.FromSeconds(3);
+                vanguard.SlashAt = vanguard.BlitzStarted + TimeSpan.FromSeconds(3);
             }
             if (vanguard.SlashReady && vanguard.SlashAt <= _timing.CurTime) Slash((uid, vanguard));
         }
