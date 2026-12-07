@@ -1,0 +1,485 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  abstract: true
+  parent: BaseMentalAction
+  id: BaseSignalAction
+  components:
+  - type: Action
+    allowGhostAction: true
+
+- type: entity
+  abstract: true
+  parent: BaseSignalAction
+  id: BaseSignalWorldAction
+  components:
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+
+- type: entity
+  abstract: true
+  parent: BaseSignalAction
+  id: BaseSignalEntityAction
+  components:
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyScry
+  name: Scry | 1 psy
+  description: Reveals a targeted area in a 6 tile radius for a minute. Creates a spooky ethereal glow there too.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: scry }
+  - type: WorldTargetAction
+    event: !type:PsyScryEvent
+      cost: 1
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyScryActive
+  name: Scry | 15 psy
+  description: Reveals a targeted area in a 6 tile radius for a minute. Creates a spooky ethereal glow there too.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: scry }
+  - type: WorldTargetAction
+    event: !type:PsyScryEvent
+      cost: 15
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyAbsorb
+  name: Absorb | 10 psy
+  description: Absorbs all pieces of biological matter within a two tile radius of the target location. Only works on or near corruption, or in sight of the marker.
+  components:
+  - type: Action
+    icon: { sprite: Interface/Actions/devour.rsi, state: icon }
+  - type: WorldTargetAction
+    event: !type:PsyAbsorbEvent
+      cost: 10
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyFalseSound
+  name: False Sound | 100 psy
+  description: Generates realistic auditory illusions, including ambient noises or necromorph sounds. Effective for distraction, deception, or stealth.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: false_sound }
+    useDelay: 120
+  - type: WorldTargetAction
+    event: !type:PsyFalseSoundEvent
+      cost: 100
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyFalseSoundActive
+  name: False Sound | 25 psy
+  description: Generates realistic auditory illusions, including ambient noises or necromorph sounds. Effective for distraction, deception, or stealth.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: false_sound }
+    useDelay: 15
+  - type: WorldTargetAction
+    event: !type:PsyFalseSoundEvent
+      cost: 25
+
+- type: entity
+  parent: BaseSignalEntityAction
+  id: ActionPsyFlicker
+  name: Flicker | 10 psy
+  description: Causes a targeted light to flicker.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: flicker }
+    useDelay: 10
+  - type: EntityTargetAction
+    event: !type:PsyFlickerEvent
+      cost: 10
+    whitelist:
+      components:
+      - PoweredLight
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyMassFlicker
+  name: Flicker, Mass | 50 psy
+  description: Causes all lights in an area to flicker.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: mass_flicker }
+    useDelay: 40
+  - type: WorldTargetAction
+    event: !type:PsyMassFlickerEvent
+      cost: 50
+
+- type: entity
+  parent: BaseSignalEntityAction
+  id: ActionPsyBlowout
+  name: Blowout | 40 psy
+  description: Destroys a target wall light, with an explosion of sparks.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: blowout }
+  - type: EntityTargetAction
+    event: !type:PsyBlowoutEvent
+      cost: 40
+    whitelist:
+      components:
+      - PoweredLight
+
+- type: entity
+  parent: BaseSignalEntityAction
+  id: ActionPsyTracer
+  name: Psychic Tracer | 110 psy
+  description: Plants a psychic tracer on a target mob, causing them to act as a visual relay for necrovision.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: tracer }
+  - type: EntityTargetAction
+    event: !type:PsyTracerEvent
+      cost: 110
+    whitelist:
+      components:
+      - MobState
+
+- type: entity
+  parent: BaseSignalEntityAction
+  id: ActionPsyWhisper
+  name: Whisper | 30 psy
+  description: Allows you to broadcast a subliminal message into the mind of a receptive target. Can be used on anyone visible.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: whisper }
+  - type: EntityTargetAction
+    event: !type:PsyWhisperEvent
+      cost: 30
+    whitelist:
+      components:
+      - MobState
+
+- type: entity
+  parent: BaseSignalEntityAction
+  id: ActionPsyMeddle
+  name: Meddle | 10 psy
+  description: Messes with whatever object you point it at.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: meddle }
+  - type: EntityTargetAction
+    event: !type:PsyMeddleEvent
+      cost: 10
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyScrawl
+  name: Bloody Scrawl | 15 psy
+  description: Writes a message in blood. Should be at least 3 tiles away from another bloody scrawl!
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: writing }
+  - type: WorldTargetAction
+    event: !type:PsyScrawlEvent
+      cost: 15
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyRune
+  name: Bloody Rune | 16 psy
+  description: Creates a spooky rune. Has no functional effects, just for decoration. Should be at least 3 tiles away from another bloody rune!
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/psy_actions.rsi, state: rune }
+  - type: WorldTargetAction
+    event: !type:PsyRuneEvent
+      cost: 16
+
+- type: entity
+  parent: BaseSignalEntityAction
+  id: ActionPsyLock
+  name: Lock | 100 psy
+  description: Forcibly closes and bolts a powered airlock, crushing creatures inside the airlock. Will automatically unbolt after some time.
+  components:
+  - type: Action
+    icon: { sprite: Interface/Actions/actions_ai.rsi, state: bolt_door }
+    useDelay: 180
+  - type: EntityTargetAction
+    event: !type:PsyLockEvent
+      cost: 100
+    whitelist:
+      components:
+      - Airlock
+
+- type: entity
+  parent: BaseSignalEntityAction
+  id: ActionPsyRepossess
+  name: Repossess | 1 psy
+  description: Ejects a signal from a necromorph.
+  components:
+  - type: Action
+    icon: Interface/Actions/eyeclose.png
+    useDelay: 5
+  - type: EntityTargetAction
+    event: !type:PsyRepossessEvent
+      cost: 1
+    whitelist:
+      components:
+      - Necromorph
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPsyBiohazardLockdown
+  name: Biohazard Lockdown | 800 psy
+  description: Trips the biohazard sensors, causing all doors to bolt and the fire alarm to engage.
+  components:
+  - type: Action
+    icon: Interface/Actions/malfunction.png
+    useDelay: 900
+  - type: WorldTargetAction
+    event: !type:PsyBiohazardLockdownEvent
+      cost: 800
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceBranch
+  name: Grow branch | 3 biomass
+  description: Grows a branch on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: minigrowth }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphBranch
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceRoot
+  name: Grow root | 7 biomass
+  description: Grows a root on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: minigrowth }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphRoot
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlacePropagator
+  name: Grow propagator | 9 biomass
+  description: Grows a propagator on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: propagator }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphPropagator
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceLamp
+  name: Grow bioluminescence nodule | 2 biomass
+  description: Grows a bioluminescence nodule on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: bioluminescence }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphLamp
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceEye
+  name: Grow eye | 15 biomass
+  description: Grows a eye on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: eye }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphEye
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceCyst
+  name: Grow cyst | 15 biomass
+  description: Grows a cyst on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/structures.rsi, state: cyst_full }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphCyst
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceSnare
+  name: Grow snare | 40 biomass
+  description: Grows a snare on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: snare }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphSnare
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceMaw
+  name: Grow maw | 40 biomass
+  description: Grows a maw on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: maw }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphMaw
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceNest
+  name: Grow nest | 110 biomass
+  description: Grows a nest on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: nest }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphNest
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionPlaceHarvester
+  name: Grow harvester | 50 biomass
+  description: Grows a harvester on corruption.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/corruption_actions.rsi, state: harvester }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:PlaceNecromorphStructureEvent
+      structure: NecromorphHarvester
+
+- type: entity
+  parent: BaseSignalWorldAction
+  id: ActionMarkerSpawn
+  name: Spawn Necromorph
+  description: Spawns the necromorph picked in the marker menu near the marker or a nest.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Mobs/Necromorphs/slasher.rsi, state: preview }
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:SpawnNecromorphEvent
+
+- type: entity
+  parent: BaseSignalAction
+  id: ActionMarkerMenu
+  name: Marker
+  description: Opens the marker menu.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/marker.rsi, state: dormant }
+  - type: InstantAction
+    event: !type:OpenMarkerMenuEvent
+
+- type: entity
+  parent: BaseSignalAction
+  id: ActionSignalJump
+  name: Jump
+  description: Jump to the marker, a nest, an eye or a necromorph.
+  components:
+  - type: Action
+    icon: { sprite: Interface/Actions/actions_ai.rsi, state: camera_jump }
+  - type: InstantAction
+    event: !type:OpenSignalJumpMenuEvent
+
+- type: entity
+  parent: BaseSignalAction
+  id: ActionSignalNecroqueue
+  name: Necroqueue
+  description: Join or leave the necroqueue. New necromorphs are automatically given to signals in it.
+  components:
+  - type: Action
+    icon: Interface/Actions/manifest.png
+  - type: InstantAction
+    event: !type:ToggleNecroqueueEvent
+
+- type: entity
+  parent: BaseSignalAction
+  id: ActionSignalBecomeMaster
+  name: Become Master Signal
+  description: Take control of the marker itself.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/master_signal.rsi, state: master }
+  - type: InstantAction
+    event: !type:BecomeMasterSignalEvent
+
+- type: entity
+  parent: BaseSignalAction
+  id: ActionSignalDowngrade
+  name: Downgrade
+  description: Go back to being a normal signal.
+  components:
+  - type: Action
+    icon: { sprite: _Dumont/Necromorph/signal.rsi, state: signal1 }
+  - type: InstantAction
+    event: !type:DowngradeMasterSignalEvent
+
+- type: entity
+  parent: BaseMentalAction
+  id: ActionNecromorphEvacuate
+  name: Evacuate
+  description: Leave this body and go back to being a signal.
+  components:
+  - type: Action
+    icon: Interface/Actions/eyeopen.png
+  - type: InstantAction
+    event: !type:EvacuateNecromorphEvent

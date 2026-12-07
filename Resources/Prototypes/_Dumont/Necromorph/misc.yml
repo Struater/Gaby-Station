@@ -1,0 +1,100 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: npcFaction
+  id: Necromorph
+  hostile:
+  - NanoTrasen
+  - Syndicate
+  - Passive
+  - PetsNT
+  - Zombie
+  - Revolutionary
+  - AllHostile
+  - Xeno
+
+- type: collectiveMind
+  id: Necromind
+  name: collective-mind-necromind
+  keycode: 'x'
+  color: "#c43a3a"
+
+- type: accent
+  id: necromorph
+  fullReplacements:
+  - accent-words-necromorph-1
+  - accent-words-necromorph-2
+  - accent-words-necromorph-3
+  - accent-words-necromorph-4
+
+- type: edgeSpreader
+  id: NecromorphCorruption
+  updatesPerSecond: 16
+
+# corruption shrugs off bullets and blades but burns well
+- type: damageModifierSet
+  id: NecromorphStructure
+  coefficients:
+    Blunt: 0.25
+    Slash: 0.25
+    Piercing: 0.25
+    Heat: 2
+
+- type: antag
+  id: NecromorphSignal
+  name: roles-antag-necromorph-signal-name
+  antagonist: true
+  setPreference: true
+  objective: roles-antag-necromorph-signal-objective
+
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleNecromorphSignal
+  name: Necromorph Signal Role
+  components:
+  - type: MindRole
+    antagPrototype: NecromorphSignal
+    exclusiveAntag: true
+    roleType: TeamAntagonist
+
+- type: entity
+  parent: BaseGameRule
+  id: NecromorphContainment
+  components:
+  - type: GameRule
+    minPlayers: 20
+  - type: NecromorphRule
+  - type: AntagSelection
+    selectionTime: PrePlayerSpawn
+    definitions:
+    - prefRoles: [ NecromorphSignal ]
+      max: 3
+      playerRatio: 15
+      briefing:
+        text: necromorph-signal-briefing
+        color: "#c43a3a"
+      mindRoles:
+      - MindRoleNecromorphSignal
+
+- type: gamePreset
+  id: NecromorphContainment
+  alias:
+  - necromorphs
+  - containment
+  name: necromorph-containment-title
+  description: necromorph-containment-description
+  showInVote: false
+  rules:
+  - NecromorphContainment
+  - BasicStationEventScheduler
+  - BasicRoundstartVariation
+
+- type: entity
+  parent: MarkerBase
+  id: NecromorphMarkerSpawnPoint
+  name: marker spawn point
+  suffix: Necromorph
+  components:
+  - type: NecromorphMarkerSpawn
+  - type: Sprite
+    layers:
+    - state: red

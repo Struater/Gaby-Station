@@ -1,0 +1,879 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: soundCollection
+  id: NecromorphSlasherAttack
+  files:
+  - /Audio/_Dumont/Necromorph/slasher/slasher_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_attack_7.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherDeath
+  files:
+  - /Audio/_Dumont/Necromorph/slasher/slasher_death_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_death_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_death_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_death_4.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherPain
+  files:
+  - /Audio/_Dumont/Necromorph/slasher/slasher_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_pain_6.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherShout
+  files:
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_4.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_shout_long_4.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/slasher/slasher_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher/slasher_speech_2.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperFootstep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_5.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperClimb
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_5.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_6.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperPain
+  files:
+  - /Audio/_Dumont/Necromorph/leaper/leaper_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_pain_6.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_pain_7.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperDeath
+  files:
+  - /Audio/_Dumont/Necromorph/leaper/leaper_death_1.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_death_2.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_death_3.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperAttack
+  files:
+  - /Audio/_Dumont/Necromorph/leaper/leaper_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_attack_7.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperShout
+  files:
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_6.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_shout_long_5.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/leaper/leaper_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_speech_4.ogg
+
+- type: soundCollection
+  id: NecromorphPukerAttack
+  files:
+  - /Audio/_Dumont/Necromorph/puker/puker_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_attack_5.ogg
+
+- type: soundCollection
+  id: NecromorphPukerDeath
+  files:
+  - /Audio/_Dumont/Necromorph/puker/puker_death_1.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_death_2.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_death_3.ogg
+
+- type: soundCollection
+  id: NecromorphPukerPain
+  files:
+  - /Audio/_Dumont/Necromorph/puker/puker_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_pain_6.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_pain_7.ogg
+
+- type: soundCollection
+  id: NecromorphPukerShout
+  files:
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_6.ogg
+
+- type: soundCollection
+  id: NecromorphPukerShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_shout_long_4.ogg
+
+- type: soundCollection
+  id: NecromorphPukerSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/puker/puker_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/puker/puker_speech_3.ogg
+
+- type: soundCollection
+  id: NecromorphSpitterAttack
+  files:
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_7.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_8.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_9.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_attack_extreme.ogg
+
+- type: soundCollection
+  id: NecromorphSpitterDeath
+  files:
+  - /Audio/_Dumont/Necromorph/spitter/spitter_death_1.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_death_2.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_death_3.ogg
+
+- type: soundCollection
+  id: NecromorphSpitterPain
+  files:
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_6.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_7.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_8.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_extreme.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_pain_extreme_2.ogg
+
+- type: soundCollection
+  id: NecromorphSpitterShout
+  files:
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_4.ogg
+
+- type: soundCollection
+  id: NecromorphSpitterShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_shout_long_5.ogg
+
+- type: soundCollection
+  id: NecromorphSpitterSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/spitter/spitter_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_speech_4.ogg
+  - /Audio/_Dumont/Necromorph/spitter/spitter_speech_5.ogg
+
+- type: soundCollection
+  id: NecromorphBrutePain
+  files:
+  - /Audio/_Dumont/Necromorph/brute/brute_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/brute/brute_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/brute/brute_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/brute/brute_pain_extreme.ogg
+
+- type: soundCollection
+  id: NecromorphBruteDeath
+  files:
+  - /Audio/_Dumont/Necromorph/brute/brute_death.ogg
+
+- type: soundCollection
+  id: NecromorphBruteAttack
+  files:
+  - /Audio/_Dumont/Necromorph/brute/brute_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/brute/brute_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/brute/brute_attack_3.ogg
+
+- type: soundCollection
+  id: NecromorphBruteShout
+  files:
+  - /Audio/_Dumont/Necromorph/brute/brute_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/brute/brute_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/brute/brute_shout_3.ogg
+
+- type: soundCollection
+  id: NecromorphBruteShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/brute/brute_shout_long.ogg
+
+- type: soundCollection
+  id: NecromorphBruteFootstep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_5.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_6.ogg
+
+- type: soundCollection
+  id: NecromorphExploderAttack
+  files:
+  - /Audio/_Dumont/Necromorph/exploder/exploder_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_attack_5.ogg
+
+- type: soundCollection
+  id: NecromorphExploderDeath
+  files:
+  - /Audio/_Dumont/Necromorph/exploder/exploder_death_1.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_death_2.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_death_3.ogg
+
+- type: soundCollection
+  id: NecromorphExploderPain
+  files:
+  - /Audio/_Dumont/Necromorph/exploder/exploder_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_pain_5.ogg
+
+- type: soundCollection
+  id: NecromorphExploderShout
+  files:
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_6.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_7.ogg
+
+- type: soundCollection
+  id: NecromorphExploderShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_shout_long_5.ogg
+
+- type: soundCollection
+  id: NecromorphExploderSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/exploder/exploder_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_speech_4.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_speech_5.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_speech_6.ogg
+  - /Audio/_Dumont/Necromorph/exploder/exploder_speech_7.ogg
+
+- type: soundCollection
+  id: NecromorphHunterAttack
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_8.ogg
+
+- type: soundCollection
+  id: NecromorphHunterPain
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_8.ogg
+
+- type: soundCollection
+  id: NecromorphHunterShout
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_8.ogg
+
+- type: soundCollection
+  id: NecromorphHunterShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_4.ogg
+
+- type: soundCollection
+  id: NecromorphHunterSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_8.ogg
+
+- type: soundCollection
+  id: NecromorphHunterRegen
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_regen_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_regen_2.ogg
+
+- type: soundCollection
+  id: NecromorphTwitcherAttack
+  files:
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_7.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_attack_8.ogg
+
+- type: soundCollection
+  id: NecromorphTwitcherDeath
+  files:
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_death_1.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_death_2.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_death_3.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_death_4.ogg
+
+- type: soundCollection
+  id: NecromorphTwitcherPain
+  files:
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_6.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_7.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_8.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_9.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_pain_extreme.ogg
+
+- type: soundCollection
+  id: NecromorphTwitcherShout
+  files:
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_5.ogg
+
+- type: soundCollection
+  id: NecromorphTwitcherShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_shout_long_5.ogg
+
+- type: soundCollection
+  id: NecromorphTwitcherSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_speech_4.ogg
+  - /Audio/_Dumont/Necromorph/twitcher/twitcher_speech_5.ogg
+
+- type: soundCollection
+  id: NecromorphUbermorphAttack
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_attack_8.ogg
+
+- type: soundCollection
+  id: NecromorphUbermorphPain
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_pain_8.ogg
+
+- type: soundCollection
+  id: NecromorphUbermorphShout
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_8.ogg
+
+- type: soundCollection
+  id: NecromorphUbermorphShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_shout_long_4.ogg
+
+- type: soundCollection
+  id: NecromorphUbermorphSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_4.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_5.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_6.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_7.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_speech_8.ogg
+
+- type: soundCollection
+  id: NecromorphUbermorphRegen
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_regen_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_regen_2.ogg
+
+- type: soundCollection
+  id: NecromorphDividerAttack
+  files:
+  - /Audio/_Dumont/Necromorph/divider/divider_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_attack_3.ogg
+
+- type: soundCollection
+  id: NecromorphDividerDeath
+  files:
+  - /Audio/_Dumont/Necromorph/divider/divider_death.ogg
+
+- type: soundCollection
+  id: NecromorphDividerPain
+  files:
+  - /Audio/_Dumont/Necromorph/divider/divider_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_pain_3.ogg
+
+- type: soundCollection
+  id: NecromorphDividerShout
+  files:
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_4.ogg
+
+- type: soundCollection
+  id: NecromorphDividerShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_5.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_6.ogg
+
+- type: soundCollection
+  id: NecromorphDividerSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_5.ogg
+  - /Audio/_Dumont/Necromorph/divider/divider_shout_long_6.ogg
+
+- type: soundCollection
+  id: NecromorphInfectorFootstep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/infector_footstep_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/infector_footstep_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/infector_footstep_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/infector_footstep_4.ogg
+
+- type: soundCollection
+  id: NecromorphInfectorAttack
+  files:
+  - /Audio/_Dumont/Necromorph/infector/infector_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_attack_5.ogg
+
+- type: soundCollection
+  id: NecromorphInfectorDeath
+  files:
+  - /Audio/_Dumont/Necromorph/infector/infector_death_1.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_death_2.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_death_3.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_death_4.ogg
+
+- type: soundCollection
+  id: NecromorphInfectorPain
+  files:
+  - /Audio/_Dumont/Necromorph/infector/infector_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_pain_4.ogg
+
+- type: soundCollection
+  id: NecromorphInfectorShout
+  files:
+  - /Audio/_Dumont/Necromorph/infector/infector_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_shout_4.ogg
+
+- type: soundCollection
+  id: NecromorphInfectorShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/infector/infector_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/infector/infector_shout_long_3.ogg
+
+- type: soundCollection
+  id: NecromorphTripodFootstep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/tripod_footstep_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/tripod_footstep_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/tripod_footstep_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/tripod_footstep_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/tripod_footstep_5.ogg
+  - /Audio/_Dumont/Necromorph/footstep/tripod_footstep_6.ogg
+
+- type: soundCollection
+  id: NecromorphTripodAttack
+  files:
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_7.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_8.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_attack_9.ogg
+
+- type: soundCollection
+  id: NecromorphTripodDeath
+  files:
+  - /Audio/_Dumont/Necromorph/tripod/tripod_death_1.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_death_2.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_death_3.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_death_4.ogg
+
+- type: soundCollection
+  id: NecromorphTripodPain
+  files:
+  - /Audio/_Dumont/Necromorph/tripod/tripod_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_pain_5.ogg
+
+- type: soundCollection
+  id: NecromorphTripodShout
+  files:
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_6.ogg
+
+- type: soundCollection
+  id: NecromorphTripodShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_long_5.ogg
+  - /Audio/_Dumont/Necromorph/tripod/tripod_shout_long_6.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerAttack
+  files:
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_7.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_8.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_attack_9.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerClimb
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_5.ogg
+  - /Audio/_Dumont/Necromorph/footstep/wall_climb_6.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerDeath
+  files:
+  - /Audio/_Dumont/Necromorph/lurker/lurker_death_1.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_death_2.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_death_3.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerFootstep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/lurker_footstep_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/lurker_footstep_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/lurker_footstep_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/lurker_footstep_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/lurker_footstep_5.ogg
+  - /Audio/_Dumont/Necromorph/footstep/lurker_footstep_6.ogg
+  - /Audio/_Dumont/Necromorph/footstep/lurker_footstep_7.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerPain
+  files:
+  - /Audio/_Dumont/Necromorph/lurker/lurker_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_pain_6.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_pain_7.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerShout
+  files:
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_6.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_7.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_shout_long_3.ogg
+
+- type: soundCollection
+  id: NecromorphLurkerSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/lurker/lurker_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/lurker/lurker_speech_4.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherEnhancedAttack
+  files:
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_4.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_5.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_6.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_7.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_attack_8.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherEnhancedDeath
+  files:
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_death_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_death_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_death_3.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherEnhancedPain
+  files:
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_pain_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_pain_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_pain_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_pain_4.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_pain_5.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_pain_extreme.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherEnhancedShout
+  files:
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_4.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_5.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_6.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherEnhancedShoutLong
+  files:
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_long_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_long_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_long_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_long_4.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_long_5.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_shout_long_6.ogg
+
+- type: soundCollection
+  id: NecromorphSlasherEnhancedSpeech
+  files:
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_speech_1.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_speech_2.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_speech_3.ogg
+  - /Audio/_Dumont/Necromorph/slasher_enhanced/eslasher_speech_4.ogg
+
+- type: soundCollection
+  id: NecromorphUbermorphSpawn
+  files:
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_spawn_1.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_spawn_2.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_spawn_3.ogg
+  - /Audio/_Dumont/Necromorph/ubermorph/ubermorph_spawn_4.ogg
+
+- type: soundCollection
+  id: NecromorphHeavySmash
+  files:
+  - /Audio/_Dumont/Necromorph/misc/heavysmash.ogg
+
+- type: soundCollection
+  id: NecromorphBigSwoosh
+  files:
+  - /Audio/_Dumont/Necromorph/misc/big_swoosh_1.ogg
+  - /Audio/_Dumont/Necromorph/misc/big_swoosh_2.ogg
+  - /Audio/_Dumont/Necromorph/misc/big_swoosh_3.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperTailSwing
+  files:
+  - /Audio/_Dumont/Necromorph/leaper/leaper_tailswing_1.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_tailswing_2.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_tailswing_3.ogg
+  - /Audio/_Dumont/Necromorph/leaper/leaper_tailswing_4.ogg
+
+- type: soundCollection
+  id: NecromorphCystFire
+  files:
+  - /Audio/_Dumont/Necromorph/cyst/cyst_fire_1.ogg
+  - /Audio/_Dumont/Necromorph/cyst/cyst_fire_2.ogg
+  - /Audio/_Dumont/Necromorph/cyst/cyst_fire_3.ogg
+  - /Audio/_Dumont/Necromorph/cyst/cyst_fire_4.ogg
+
+- type: soundCollection
+  id: NecromorphBruteStep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_5.ogg
+  - /Audio/_Dumont/Necromorph/footstep/brute_step_6.ogg
+
+- type: soundCollection
+  id: NecromorphExploderStep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/exploder_footstep_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/exploder_footstep_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/exploder_footstep_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/exploder_footstep_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/exploder_footstep_5.ogg
+  - /Audio/_Dumont/Necromorph/footstep/exploder_footstep_6.ogg
+  - /Audio/_Dumont/Necromorph/footstep/exploder_footstep_7.ogg
+
+- type: soundCollection
+  id: NecromorphLeaperStep
+  files:
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_1.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_2.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_3.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_4.ogg
+  - /Audio/_Dumont/Necromorph/footstep/leaper_footstep_5.ogg

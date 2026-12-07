@@ -1,0 +1,2283 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphSlasherBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphSlasher
+
+- type: entity
+  parent: [ PartNecromorphSlasherBase, BaseChest ]
+  id: ChestNecromorphSlasher
+  name: slasher chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphSlasherBase, BaseHead ]
+  id: HeadNecromorphSlasher
+  name: slasher head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7
+
+- type: entity
+  parent: [ PartNecromorphSlasherBase, BaseLeftArm ]
+  id: LeftArmNecromorphSlasher
+  name: slasher left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+
+- type: entity
+  parent: [ PartNecromorphSlasherBase, BaseRightArm ]
+  id: RightArmNecromorphSlasher
+  name: slasher right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+
+- type: entity
+  parent: [ PartNecromorphSlasherBase, BaseLeftLeg ]
+  id: LeftLegNecromorphSlasher
+  name: slasher left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86
+
+- type: entity
+  parent: [ PartNecromorphSlasherBase, BaseRightLeg ]
+  id: RightLegNecromorphSlasher
+  name: slasher right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphSlasherEnhancedBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphSlasherEnhanced
+
+- type: entity
+  parent: [ PartNecromorphSlasherEnhancedBase, BaseChest ]
+  id: ChestNecromorphSlasherEnhanced
+  name: enhanced slasher chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 300
+    integrityCap: 300
+    thresholds:
+      Minor: 262.5
+      Moderate: 187.5
+      Severe: 93.8
+      Critical: 37.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 17.5
+
+- type: entity
+  parent: [ PartNecromorphSlasherEnhancedBase, BaseHead ]
+  id: HeadNecromorphSlasherEnhanced
+  name: enhanced slasher head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 50
+    integrityCap: 50
+    thresholds:
+      Minor: 43.8
+      Moderate: 31.2
+      Severe: 15.6
+      Critical: 6.2
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 15
+
+- type: entity
+  parent: [ PartNecromorphSlasherEnhancedBase, BaseLeftArm ]
+  id: LeftArmNecromorphSlasherEnhanced
+  name: enhanced slasher left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+
+- type: entity
+  parent: [ PartNecromorphSlasherEnhancedBase, BaseRightArm ]
+  id: RightArmNecromorphSlasherEnhanced
+  name: enhanced slasher right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+
+- type: entity
+  parent: [ PartNecromorphSlasherEnhancedBase, BaseLeftLeg ]
+  id: LeftLegNecromorphSlasherEnhanced
+  name: enhanced slasher left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 40
+    integrityCap: 40
+    thresholds:
+      Minor: 35
+      Moderate: 25
+      Severe: 12.5
+      Critical: 5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  parent: [ PartNecromorphSlasherEnhancedBase, BaseRightLeg ]
+  id: RightLegNecromorphSlasherEnhanced
+  name: enhanced slasher right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 40
+    integrityCap: 40
+    thresholds:
+      Minor: 35
+      Moderate: 25
+      Severe: 12.5
+      Critical: 5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphLeaperBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphLeaper
+
+- type: entity
+  parent: [ PartNecromorphLeaperBase, BaseChest ]
+  id: ChestNecromorphLeaper
+  name: leaper chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphLeaperBase, BaseHead ]
+  id: HeadNecromorphLeaper
+  name: leaper head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 3
+
+- type: entity
+  parent: [ PartNecromorphLeaperBase, BaseLeftArm ]
+  id: LeftArmNecromorphLeaper
+  name: leaper left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 6
+
+- type: entity
+  parent: [ PartNecromorphLeaperBase, BaseRightArm ]
+  id: RightArmNecromorphLeaper
+  name: leaper right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 6
+
+- type: entity
+  parent: [ PartNecromorphLeaperBase, BaseLeftLeg ]
+  id: LeftLegNecromorphLeaper
+  name: leaper left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 20
+    integrityCap: 20
+    thresholds:
+      Minor: 17.5
+      Moderate: 12.5
+      Severe: 6.2
+      Critical: 2.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 3.5
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  parent: [ PartNecromorphLeaperBase, BaseRightLeg ]
+  id: RightLegNecromorphLeaper
+  name: leaper right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 20
+    integrityCap: 20
+    thresholds:
+      Minor: 17.5
+      Moderate: 12.5
+      Severe: 6.2
+      Critical: 2.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 3.5
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphLeaperEnhancedBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphLeaperEnhanced
+
+- type: entity
+  parent: [ PartNecromorphLeaperEnhancedBase, BaseChest ]
+  id: ChestNecromorphLeaperEnhanced
+  name: enhanced leaper chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 20
+
+- type: entity
+  parent: [ PartNecromorphLeaperEnhancedBase, BaseHead ]
+  id: HeadNecromorphLeaperEnhanced
+  name: enhanced leaper head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphLeaperEnhancedBase, BaseLeftArm ]
+  id: LeftArmNecromorphLeaperEnhanced
+  name: enhanced leaper left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 15
+
+- type: entity
+  parent: [ PartNecromorphLeaperEnhancedBase, BaseRightArm ]
+  id: RightArmNecromorphLeaperEnhanced
+  name: enhanced leaper right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 15
+
+- type: entity
+  parent: [ PartNecromorphLeaperEnhancedBase, BaseLeftLeg ]
+  id: LeftLegNecromorphLeaperEnhanced
+  name: enhanced leaper left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 5
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  parent: [ PartNecromorphLeaperEnhancedBase, BaseRightLeg ]
+  id: RightLegNecromorphLeaperEnhanced
+  name: enhanced leaper right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 5
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphHopperBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/hopper.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/hopper.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphHopper
+
+- type: entity
+  parent: [ PartNecromorphHopperBase, BaseChest ]
+  id: ChestNecromorphHopper
+  name: hopper chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 100
+    integrityCap: 100
+    thresholds:
+      Minor: 87.5
+      Moderate: 62.5
+      Severe: 31.2
+      Critical: 12.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 4
+
+- type: entity
+  parent: [ PartNecromorphHopperBase, BaseHead ]
+  id: HeadNecromorphHopper
+  name: hopper head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 15
+    integrityCap: 15
+    thresholds:
+      Minor: 13.1
+      Moderate: 9.4
+      Severe: 4.7
+      Critical: 1.9
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+
+- type: entity
+  parent: [ PartNecromorphHopperBase, BaseLeftArm ]
+  id: LeftArmNecromorphHopper
+  name: hopper left arm
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 10
+    integrityCap: 10
+    thresholds:
+      Minor: 8.8
+      Moderate: 6.2
+      Severe: 3.1
+      Critical: 1.2
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 1
+
+- type: entity
+  parent: [ PartNecromorphHopperBase, BaseRightArm ]
+  id: RightArmNecromorphHopper
+  name: hopper right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 10
+    integrityCap: 10
+    thresholds:
+      Minor: 8.8
+      Moderate: 6.2
+      Severe: 3.1
+      Critical: 1.2
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 1
+
+- type: entity
+  parent: [ PartNecromorphHopperBase, BaseLeftLeg ]
+  id: LeftLegNecromorphHopper
+  name: hopper left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 15
+    integrityCap: 15
+    thresholds:
+      Minor: 13.1
+      Moderate: 9.4
+      Severe: 4.7
+      Critical: 1.9
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+  - type: MovementBodyPart
+    walkSpeed: 2.5
+    sprintSpeed: 4.17
+
+- type: entity
+  parent: [ PartNecromorphHopperBase, BaseRightLeg ]
+  id: RightLegNecromorphHopper
+  name: hopper right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 15
+    integrityCap: 15
+    thresholds:
+      Minor: 13.1
+      Moderate: 9.4
+      Severe: 4.7
+      Critical: 1.9
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+  - type: MovementBodyPart
+    walkSpeed: 2.5
+    sprintSpeed: 4.17
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphBruteBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphBrute
+
+- type: entity
+  parent: [ PartNecromorphBruteBase, BaseChest ]
+  id: ChestNecromorphBrute
+  name: brute chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 400
+    integrityCap: 400
+    thresholds:
+      Minor: 350
+      Moderate: 250
+      Severe: 125
+      Critical: 50
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 81
+
+- type: entity
+  parent: [ PartNecromorphBruteBase, BaseHead ]
+  id: HeadNecromorphBrute
+  name: brute head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 100
+    integrityCap: 100
+    thresholds:
+      Minor: 87.5
+      Moderate: 62.5
+      Severe: 31.2
+      Critical: 12.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 15
+
+- type: entity
+  parent: [ PartNecromorphBruteBase, BaseLeftArm ]
+  id: LeftArmNecromorphBrute
+  name: brute left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 150
+    integrityCap: 150
+    thresholds:
+      Minor: 131.2
+      Moderate: 93.8
+      Severe: 46.9
+      Critical: 18.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 21
+
+- type: entity
+  parent: [ PartNecromorphBruteBase, BaseRightArm ]
+  id: RightArmNecromorphBrute
+  name: brute right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 150
+    integrityCap: 150
+    thresholds:
+      Minor: 131.2
+      Moderate: 93.8
+      Severe: 46.9
+      Critical: 18.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 21
+
+- type: entity
+  parent: [ PartNecromorphBruteBase, BaseLeftLeg ]
+  id: LeftLegNecromorphBrute
+  name: brute left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 150
+    integrityCap: 150
+    thresholds:
+      Minor: 131.2
+      Moderate: 93.8
+      Severe: 46.9
+      Critical: 18.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 21
+  - type: MovementBodyPart
+    walkSpeed: 1.01
+    sprintSpeed: 1.69
+
+- type: entity
+  parent: [ PartNecromorphBruteBase, BaseRightLeg ]
+  id: RightLegNecromorphBrute
+  name: brute right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 150
+    integrityCap: 150
+    thresholds:
+      Minor: 131.2
+      Moderate: 93.8
+      Severe: 46.9
+      Critical: 18.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 21
+  - type: MovementBodyPart
+    walkSpeed: 1.01
+    sprintSpeed: 1.69
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphExploderBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/exploder.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/exploder.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphExploder
+
+- type: entity
+  parent: [ PartNecromorphExploderBase, BaseChest ]
+  id: ChestNecromorphExploder
+  name: exploder chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 15
+
+- type: entity
+  parent: [ PartNecromorphExploderBase, BaseHead ]
+  id: HeadNecromorphExploder
+  name: exploder head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+
+- type: entity
+  parent: [ PartNecromorphExploderBase, BaseLeftArm ]
+  id: LeftArmNecromorphExploder
+  name: exploder left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphExploderBase, BaseRightArm ]
+  id: RightArmNecromorphExploder
+  name: exploder right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 5
+
+- type: entity
+  parent: [ PartNecromorphExploderBase, BaseLeftLeg ]
+  id: LeftLegNecromorphExploder
+  name: exploder left leg
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 20
+    integrityCap: 20
+    thresholds:
+      Minor: 17.5
+      Moderate: 12.5
+      Severe: 6.2
+      Critical: 2.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 0
+  - type: MovementBodyPart
+    walkSpeed: 1.67
+    sprintSpeed: 2.78
+
+- type: entity
+  parent: [ PartNecromorphExploderBase, BaseRightLeg ]
+  id: RightLegNecromorphExploder
+  name: exploder right leg
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 40
+    integrityCap: 40
+    thresholds:
+      Minor: 35
+      Moderate: 25
+      Severe: 12.5
+      Critical: 5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 0
+  - type: MovementBodyPart
+    walkSpeed: 1.67
+    sprintSpeed: 2.78
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphExploderEnhancedBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/exploder_enhanced.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/exploder_enhanced.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphExploderEnhanced
+
+- type: entity
+  parent: [ PartNecromorphExploderEnhancedBase, BaseChest ]
+  id: ChestNecromorphExploderEnhanced
+  name: enhanced exploder chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphExploderEnhancedBase, BaseHead ]
+  id: HeadNecromorphExploderEnhanced
+  name: enhanced exploder head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 9
+
+- type: entity
+  parent: [ PartNecromorphExploderEnhancedBase, BaseLeftArm ]
+  id: LeftArmNecromorphExploderEnhanced
+  name: enhanced exploder left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 16
+
+- type: entity
+  parent: [ PartNecromorphExploderEnhancedBase, BaseRightArm ]
+  id: RightArmNecromorphExploderEnhanced
+  name: enhanced exploder right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7
+
+- type: entity
+  parent: [ PartNecromorphExploderEnhancedBase, BaseLeftLeg ]
+  id: LeftLegNecromorphExploderEnhanced
+  name: enhanced exploder left leg
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 20
+    integrityCap: 20
+    thresholds:
+      Minor: 17.5
+      Moderate: 12.5
+      Severe: 6.2
+      Critical: 2.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 0
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86
+
+- type: entity
+  parent: [ PartNecromorphExploderEnhancedBase, BaseRightLeg ]
+  id: RightLegNecromorphExploderEnhanced
+  name: enhanced exploder right leg
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 0
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphPukerBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphPuker
+
+- type: entity
+  parent: [ PartNecromorphPukerBase, BaseChest ]
+  id: ChestNecromorphPuker
+  name: puker chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 17.5
+
+- type: entity
+  parent: [ PartNecromorphPukerBase, BaseHead ]
+  id: HeadNecromorphPuker
+  name: puker head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 15
+
+- type: entity
+  parent: [ PartNecromorphPukerBase, BaseLeftArm ]
+  id: LeftArmNecromorphPuker
+  name: puker left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 20
+    integrityCap: 20
+    thresholds:
+      Minor: 17.5
+      Moderate: 12.5
+      Severe: 6.2
+      Critical: 2.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+
+- type: entity
+  parent: [ PartNecromorphPukerBase, BaseRightArm ]
+  id: RightArmNecromorphPuker
+  name: puker right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 20
+    integrityCap: 20
+    thresholds:
+      Minor: 17.5
+      Moderate: 12.5
+      Severe: 6.2
+      Critical: 2.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+
+- type: entity
+  parent: [ PartNecromorphPukerBase, BaseLeftLeg ]
+  id: LeftLegNecromorphPuker
+  name: puker left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86
+
+- type: entity
+  parent: [ PartNecromorphPukerBase, BaseRightLeg ]
+  id: RightLegNecromorphPuker
+  name: puker right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7.5
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphSpitterBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphSpitter
+
+- type: entity
+  parent: [ PartNecromorphSpitterBase, BaseChest ]
+  id: ChestNecromorphSpitter
+  name: spitter chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphSpitterBase, BaseHead ]
+  id: HeadNecromorphSpitter
+  name: spitter head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7
+
+- type: entity
+  parent: [ PartNecromorphSpitterBase, BaseLeftArm ]
+  id: LeftArmNecromorphSpitter
+  name: spitter left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+
+- type: entity
+  parent: [ PartNecromorphSpitterBase, BaseRightArm ]
+  id: RightArmNecromorphSpitter
+  name: spitter right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 25
+    integrityCap: 25
+    thresholds:
+      Minor: 21.9
+      Moderate: 15.6
+      Severe: 7.8
+      Critical: 3.1
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+
+- type: entity
+  parent: [ PartNecromorphSpitterBase, BaseLeftLeg ]
+  id: LeftLegNecromorphSpitter
+  name: spitter left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 28
+    integrityCap: 28
+    thresholds:
+      Minor: 24.5
+      Moderate: 17.5
+      Severe: 8.8
+      Critical: 3.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  parent: [ PartNecromorphSpitterBase, BaseRightLeg ]
+  id: RightLegNecromorphSpitter
+  name: spitter right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 28
+    integrityCap: 28
+    thresholds:
+      Minor: 24.5
+      Moderate: 17.5
+      Severe: 8.8
+      Critical: 3.5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 2
+  - type: MovementBodyPart
+    walkSpeed: 1.76
+    sprintSpeed: 2.94
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphTwitcherBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphTwitcher
+
+- type: entity
+  parent: [ PartNecromorphTwitcherBase, BaseChest ]
+  id: ChestNecromorphTwitcher
+  name: twitcher chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 35
+
+- type: entity
+  parent: [ PartNecromorphTwitcherBase, BaseHead ]
+  id: HeadNecromorphTwitcher
+  name: twitcher head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 20
+
+- type: entity
+  parent: [ PartNecromorphTwitcherBase, BaseLeftArm ]
+  id: LeftArmNecromorphTwitcher
+  name: twitcher left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7
+
+- type: entity
+  parent: [ PartNecromorphTwitcherBase, BaseRightArm ]
+  id: RightArmNecromorphTwitcher
+  name: twitcher right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 30
+    integrityCap: 30
+    thresholds:
+      Minor: 26.2
+      Moderate: 18.8
+      Severe: 9.4
+      Critical: 3.8
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7
+
+- type: entity
+  parent: [ PartNecromorphTwitcherBase, BaseLeftLeg ]
+  id: LeftLegNecromorphTwitcher
+  name: twitcher left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7
+  - type: MovementBodyPart
+    walkSpeed: 2.22
+    sprintSpeed: 3.7
+
+- type: entity
+  parent: [ PartNecromorphTwitcherBase, BaseRightLeg ]
+  id: RightLegNecromorphTwitcher
+  name: twitcher right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 35
+    integrityCap: 35
+    thresholds:
+      Minor: 30.6
+      Moderate: 21.9
+      Severe: 10.9
+      Critical: 4.4
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 7
+  - type: MovementBodyPart
+    walkSpeed: 2.22
+    sprintSpeed: 3.7
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphTwitcherOracleBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphTwitcherOracle
+
+- type: entity
+  parent: [ PartNecromorphTwitcherOracleBase, BaseChest ]
+  id: ChestNecromorphTwitcherOracle
+  name: oracle twitcher chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 175
+      Moderate: 125
+      Severe: 62.5
+      Critical: 25
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 36
+
+- type: entity
+  parent: [ PartNecromorphTwitcherOracleBase, BaseHead ]
+  id: HeadNecromorphTwitcherOracle
+  name: oracle twitcher head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 26
+
+- type: entity
+  parent: [ PartNecromorphTwitcherOracleBase, BaseLeftArm ]
+  id: LeftArmNecromorphTwitcherOracle
+  name: oracle twitcher left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 40
+    integrityCap: 40
+    thresholds:
+      Minor: 35
+      Moderate: 25
+      Severe: 12.5
+      Critical: 5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 16
+
+- type: entity
+  parent: [ PartNecromorphTwitcherOracleBase, BaseRightArm ]
+  id: RightArmNecromorphTwitcherOracle
+  name: oracle twitcher right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 40
+    integrityCap: 40
+    thresholds:
+      Minor: 35
+      Moderate: 25
+      Severe: 12.5
+      Critical: 5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 16
+
+- type: entity
+  parent: [ PartNecromorphTwitcherOracleBase, BaseLeftLeg ]
+  id: LeftLegNecromorphTwitcherOracle
+  name: oracle twitcher left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 16
+  - type: MovementBodyPart
+    walkSpeed: 2.5
+    sprintSpeed: 4.17
+
+- type: entity
+  parent: [ PartNecromorphTwitcherOracleBase, BaseRightLeg ]
+  id: RightLegNecromorphTwitcherOracle
+  name: oracle twitcher right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 16
+  - type: MovementBodyPart
+    walkSpeed: 2.5
+    sprintSpeed: 4.17
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphUbermorphBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphUbermorph
+
+- type: entity
+  parent: [ PartNecromorphUbermorphBase, BaseChest ]
+  id: ChestNecromorphUbermorph
+  name: ubermorph chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 800
+    integrityCap: 800
+    thresholds:
+      Minor: 700
+      Moderate: 500
+      Severe: 250
+      Critical: 100
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 20
+
+- type: entity
+  parent: [ PartNecromorphUbermorphBase, BaseHead ]
+  id: HeadNecromorphUbermorph
+  name: ubermorph head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 55
+    integrityCap: 55
+    thresholds:
+      Minor: 48.1
+      Moderate: 34.4
+      Severe: 17.2
+      Critical: 6.9
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphUbermorphBase, BaseLeftArm ]
+  id: LeftArmNecromorphUbermorph
+  name: ubermorph left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 50
+    integrityCap: 50
+    thresholds:
+      Minor: 43.8
+      Moderate: 31.2
+      Severe: 15.6
+      Critical: 6.2
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphUbermorphBase, BaseRightArm ]
+  id: RightArmNecromorphUbermorph
+  name: ubermorph right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 50
+    integrityCap: 50
+    thresholds:
+      Minor: 43.8
+      Moderate: 31.2
+      Severe: 15.6
+      Critical: 6.2
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+
+- type: entity
+  parent: [ PartNecromorphUbermorphBase, BaseLeftLeg ]
+  id: LeftLegNecromorphUbermorph
+  name: ubermorph left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 55
+    integrityCap: 55
+    thresholds:
+      Minor: 48.1
+      Moderate: 34.4
+      Severe: 17.2
+      Critical: 6.9
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+  - type: MovementBodyPart
+    walkSpeed: 1.94
+    sprintSpeed: 3.23
+
+- type: entity
+  parent: [ PartNecromorphUbermorphBase, BaseRightLeg ]
+  id: RightLegNecromorphUbermorph
+  name: ubermorph right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 55
+    integrityCap: 55
+    thresholds:
+      Minor: 48.1
+      Moderate: 34.4
+      Severe: 17.2
+      Critical: 6.9
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 10
+  - type: MovementBodyPart
+    walkSpeed: 1.94
+    sprintSpeed: 3.23
+
+- type: entity
+  abstract: true
+  parent: PartNecromorphBase
+  id: PartNecromorphHunterBase
+  components:
+  - type: Sprite
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+  - type: Icon
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: NecromorphHunter
+
+- type: entity
+  parent: [ PartNecromorphHunterBase, BaseChest ]
+  id: ChestNecromorphHunter
+  name: hunter chest
+  components:
+  - type: Sprite
+    state: chest
+  - type: Icon
+    state: chest
+  - type: Woundable
+    integrity: 400
+    integrityCap: 400
+    thresholds:
+      Minor: 350
+      Moderate: 250
+      Severe: 125
+      Critical: 50
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 90
+
+- type: entity
+  parent: [ PartNecromorphHunterBase, BaseHead ]
+  id: HeadNecromorphHunter
+  name: hunter head
+  components:
+  - type: Sprite
+    state: head
+  - type: Icon
+    state: head
+  - type: Woundable
+    integrity: 50
+    integrityCap: 50
+    thresholds:
+      Minor: 43.8
+      Moderate: 31.2
+      Severe: 15.6
+      Critical: 6.2
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 30
+
+- type: entity
+  parent: [ PartNecromorphHunterBase, BaseLeftArm ]
+  id: LeftArmNecromorphHunter
+  name: hunter left arm
+  components:
+  - type: Sprite
+    state: l_arm
+  - type: Icon
+    state: l_arm
+  - type: Woundable
+    integrity: 40
+    integrityCap: 40
+    thresholds:
+      Minor: 35
+      Moderate: 25
+      Severe: 12.5
+      Critical: 5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 20
+
+- type: entity
+  parent: [ PartNecromorphHunterBase, BaseRightArm ]
+  id: RightArmNecromorphHunter
+  name: hunter right arm
+  components:
+  - type: Sprite
+    state: r_arm
+  - type: Icon
+    state: r_arm
+  - type: Woundable
+    integrity: 40
+    integrityCap: 40
+    thresholds:
+      Minor: 35
+      Moderate: 25
+      Severe: 12.5
+      Critical: 5
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 20
+
+- type: entity
+  parent: [ PartNecromorphHunterBase, BaseLeftLeg ]
+  id: LeftLegNecromorphHunter
+  name: hunter left leg
+  components:
+  - type: Sprite
+    state: l_leg
+  - type: Icon
+    state: l_leg
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 20
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86
+
+- type: entity
+  parent: [ PartNecromorphHunterBase, BaseRightLeg ]
+  id: RightLegNecromorphHunter
+  name: hunter right leg
+  components:
+  - type: Sprite
+    state: r_leg
+  - type: Icon
+    state: r_leg
+  - type: Woundable
+    integrity: 45
+    integrityCap: 45
+    thresholds:
+      Minor: 39.4
+      Moderate: 28.1
+      Severe: 14.1
+      Critical: 5.6
+      Mangled: 0
+  - type: WoundableVisuals
+    damageOverlayGroups: null
+    bleedingOverlay: null
+  - type: Biomass
+    biomass: 20
+  - type: MovementBodyPart
+    walkSpeed: 1.72
+    sprintSpeed: 2.86

@@ -1,0 +1,523 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  id: NecromorphCorruption
+  name: corruption
+  description: There is something scary in it.
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _Dumont/Necromorph/corruption.rsi
+    state: corruption0
+    drawdepth: FloorObjects
+    color: "#ffffff14"
+  - type: IconSmooth
+    key: necromorph_corruption
+    additionalKeys:
+    - walls
+    base: corruption
+    mode: CardinalFlags
+  - type: Appearance
+  - type: Physics
+    bodyType: Static
+    canCollide: false
+  - type: Damageable
+    damageContainer: StructuralInorganic
+    damageModifierSet: NecromorphStructure
+    damage:
+      types:
+        Structural: 17
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 20
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: EdgeSpreader
+    id: NecromorphCorruption
+  - type: Corruption
+  - type: MarkerVision
+    range: 1.5
+  - type: Flammable
+    fireSpread: true
+    damage:
+      types:
+        Heat: 1.5
+  - type: Reactive
+    groups:
+      Flammable: [ Touch ]
+      Extinguish: [ Touch ]
+
+- type: entity
+  abstract: true
+  id: BaseNecromorphStructure
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _Dumont/Necromorph/structures.rsi
+    drawdepth: Objects
+    noRot: true
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Appearance
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        hard: false
+        layer:
+        - MidImpassable
+  - type: Damageable
+    damageContainer: StructuralInorganic
+    damageModifierSet: NecromorphStructure
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 25
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: gib
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: MeleeSound
+    soundGroups:
+      Brute:
+        path: /Audio/Animals/Blob/attackblob.ogg
+  - type: NecromorphStructure
+
+- type: entity
+  abstract: true
+  parent: BaseNecromorphStructure
+  id: BaseNecromorphNode
+  components:
+  - type: NecromorphStructure
+    dieOffCorruption: true
+  - type: CorruptionNode
+
+- type: entity
+  parent: BaseNecromorphNode
+  id: NecromorphBranch
+  name: branch
+  description: A pulsing bundle of fleshy roots, feeding the corruption around it.
+  components:
+  - type: Sprite
+    layers:
+    - state: minigrowth3
+      map: [ "random" ]
+  - type: RandomSprite
+    available:
+    - random:
+        minigrowth3: ""
+        minigrowth4: ""
+  - type: NecromorphStructure
+    cost: 3
+  - type: CorruptionNode
+    remaining: 80
+    range: 5
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 45
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphNode
+  id: NecromorphRoot
+  name: root
+  description: A thick root of flesh, spreading corruption further than branches can.
+  components:
+  - type: Sprite
+    layers:
+    - state: minigrowth1
+      map: [ "random" ]
+  - type: RandomSprite
+    available:
+    - random:
+        minigrowth1: ""
+        minigrowth2: ""
+  - type: NecromorphStructure
+    cost: 7
+  - type: CorruptionNode
+    remaining: 60
+    range: 8
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 45
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphNode
+  id: NecromorphPropagator
+  name: propagator
+  description: A massive growth that floods the area with corruption.
+  components:
+  - type: Sprite
+    state: growth
+  - type: NecromorphStructure
+    cost: 9
+    markerOnly: true
+    sameDistance: 3
+  - type: CorruptionNode
+    remaining: 300
+    range: 12
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphStructure
+  id: NecromorphLamp
+  name: bioluminescence nodule
+  description: A candle to light the way home.
+  components:
+  - type: Sprite
+    state: light
+  - type: PointLight
+    radius: 4
+    energy: 1
+    color: "#FFA500"
+  - type: NecromorphStructure
+    cost: 2
+    canPlaceInSight: true
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 20
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphStructure
+  id: NecromorphEye
+  name: eye
+  description: It knows you. You cannot escape its gaze.
+  components:
+  - type: Sprite
+    state: eye
+  - type: PointLight
+    radius: 2
+    energy: 1.5
+    color: "#FFA500"
+  - type: NecromorphStructure
+    cost: 15
+    canPlaceInSight: true
+    sameDistance: 4
+  - type: CorruptionEye
+  - type: MarkerVision
+    range: 6
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 30
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphStructure
+  id: NecromorphCyst
+  name: cyst
+  description: A swollen sac clinging to the wall. Something inside it twitches.
+  components:
+  - type: Sprite
+    layers:
+    - state: cyst_empty
+      map: [ "base" ]
+  - type: GenericVisualizer
+    visuals:
+      enum.CystVisuals.Ready:
+        base:
+          True: { state: cyst_full }
+          False: { state: cyst_empty }
+  - type: NecromorphStructure
+    cost: 15
+    requireWall: true
+    sameDistance: 2
+  - type: Cyst
+    projectile: BulletCystBioBomb
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphStructure
+  id: NecromorphSnare
+  name: snare
+  description: A coiling looped biomass that twists and trips anything that comes too close.
+  components:
+  - type: Sprite
+    state: snare
+    drawdepth: FloorObjects
+  - type: NecromorphStructure
+    cost: 40
+    canPlaceInSight: true
+    sameDistance: 1
+  - type: Slippery
+    slipData:
+      knockdownTime: 5
+  - type: StepTrigger
+    intersectRatio: 0.2
+    blacklist:
+      components:
+      - Necromorph
+  - type: CollisionWake
+    enabled: false
+  - type: Fixtures
+    fixtures:
+      slips:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        hard: false
+        layer:
+        - SlipLayer
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphStructure
+  id: NecromorphMaw
+  name: maw
+  description: A disgusting mass of throbbing flesh and gnashing teeth, it looks like something out of a nightmare.
+  components:
+  - type: Sprite
+    drawdepth: FloorObjects
+    layers:
+    - state: maw
+      map: [ "base" ]
+  - type: GenericVisualizer
+    visuals:
+      enum.MawVisuals.Eating:
+        base:
+          True: { state: maw_active }
+          False: { state: maw }
+  - type: NecromorphStructure
+    cost: 40
+    markerOnly: true
+    sameDistance: 1
+  - type: Maw
+  - type: Strap
+    position: Down
+    rotation: -90
+    buckleDoafterTime: 5
+    unbuckleDoafterTime: 6
+    selfUnBuckleDelay: 8
+    buckleBreakOnDamage: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        hard: false
+        mask:
+        - MobMask
+        layer:
+        - MidImpassable
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 30
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseNecromorphStructure
+  id: NecromorphNest
+  name: nest
+  description: A writhing mound of flesh, something is growing inside.
+  components:
+  - type: Sprite
+    sprite: _Dumont/Necromorph/nest.rsi
+    state: nest
+  - type: PointLight
+    radius: 3
+    energy: 0.5
+    color: "#BCB10D"
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 500
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: NecromorphStructure
+    cost: 110
+    markerOnly: true
+    sameDistance: 2
+  - type: Nest
+
+- type: entity
+  parent: BaseNecromorphStructure
+  id: NecromorphHarvester
+  name: harvester
+  description: A towering pillar of flesh with tentacles burrowing into everything around it.
+  components:
+  - type: Sprite
+    sprite: _Dumont/Necromorph/harvester.rsi
+    offset: 0, 0.25
+    layers:
+    - state: closed
+      map: [ "base" ]
+  - type: GenericVisualizer
+    visuals:
+      enum.HarvesterVisuals.Active:
+        base:
+          True: { state: active }
+          False: { state: closed }
+  - type: PointLight
+    radius: 5
+    energy: 0.5
+    color: "#BCB10D"
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 500
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: NecromorphStructure
+    cost: 50
+    markerOnly: true
+    sameDistance: 3
+  - type: Harvester
+
+- type: entity
+  parent: BaseBullet
+  id: BulletCystBioBomb
+  name: bio bomb
+  description: A wiggling creature which looks fit to burst any moment.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Dumont/Necromorph/structures.rsi
+    layers:
+    - state: cyst_bomb
+  - type: Projectile
+    damage:
+      types:
+        Heat: 25
+
+- type: entity
+  id: NecromorphScry
+  name: scry
+  description: A ghostly glow hangs in the air here.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: MarkerVision
+    range: 6
+  - type: PointLight
+    radius: 3
+    energy: 0.6
+    color: "#9a5cff"
+  - type: TimedDespawn
+    lifetime: 60
+
+- type: entity
+  id: NecromorphRune
+  name: rune
+  description: Graffiti. Damn kids.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _Dumont/Necromorph/runes.rsi
+    drawdepth: FloorObjects
+    color: "#8b0000"
+    layers:
+    - state: rune1
+      map: [ "random" ]
+  - type: RandomSprite
+    available:
+    - random:
+        rune1: ""
+        rune2: ""
+        rune3: ""
+        rune4: ""
+        rune5: ""
+  - type: Clickable
+  - type: Physics
+    canCollide: false
+
+- type: entity
+  id: NecromorphWriting
+  name: writing
+  description: It looks like a writing in blood.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _Dumont/Necromorph/writing.rsi
+    drawdepth: FloorObjects
+    color: "#850707"
+    scale: 2, 2
+    layers:
+    - state: writing1
+      map: [ "random" ]
+  - type: RandomSprite
+    available:
+    - random:
+        writing1: ""
+        writing2: ""
+        writing3: ""
+        writing4: ""
+        writing5: ""
+  - type: Clickable
+  - type: Physics
+    canCollide: false
+  - type: NecromorphWriting

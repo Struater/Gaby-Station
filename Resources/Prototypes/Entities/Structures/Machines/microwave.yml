@@ -113,6 +113,8 @@
   name: microwave
   description: It's magic.
   components:
+  - type: Biomass # Dumont
+    produce: 0.02
   - type: Microwave
     capacity: 10
     validRecipeTypes: Microwave

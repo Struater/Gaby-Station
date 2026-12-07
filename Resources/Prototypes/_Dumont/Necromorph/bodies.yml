@@ -1,0 +1,337 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: body
+  id: NecromorphSlasher
+  name: "slasher"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphSlasher
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphSlasher
+    left arm:
+      part: LeftArmNecromorphSlasher
+    right arm:
+      part: RightArmNecromorphSlasher
+    left leg:
+      part: LeftLegNecromorphSlasher
+    right leg:
+      part: RightLegNecromorphSlasher
+
+- type: body
+  id: NecromorphSlasherEnhanced
+  name: "enhanced slasher"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphSlasherEnhanced
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphSlasherEnhanced
+    left arm:
+      part: LeftArmNecromorphSlasherEnhanced
+    right arm:
+      part: RightArmNecromorphSlasherEnhanced
+    left leg:
+      part: LeftLegNecromorphSlasherEnhanced
+    right leg:
+      part: RightLegNecromorphSlasherEnhanced
+
+- type: body
+  id: NecromorphLeaper
+  name: "leaper"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphLeaper
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphLeaper
+    left arm:
+      part: LeftArmNecromorphLeaper
+    right arm:
+      part: RightArmNecromorphLeaper
+    left leg:
+      part: LeftLegNecromorphLeaper
+    right leg:
+      part: RightLegNecromorphLeaper
+
+- type: body
+  id: NecromorphLeaperEnhanced
+  name: "enhanced leaper"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphLeaperEnhanced
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphLeaperEnhanced
+    left arm:
+      part: LeftArmNecromorphLeaperEnhanced
+    right arm:
+      part: RightArmNecromorphLeaperEnhanced
+    left leg:
+      part: LeftLegNecromorphLeaperEnhanced
+    right leg:
+      part: RightLegNecromorphLeaperEnhanced
+
+- type: body
+  id: NecromorphHopper
+  name: "hopper"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphHopper
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphHopper
+    left arm:
+      part: LeftArmNecromorphHopper
+    right arm:
+      part: RightArmNecromorphHopper
+    left leg:
+      part: LeftLegNecromorphHopper
+    right leg:
+      part: RightLegNecromorphHopper
+
+- type: body
+  id: NecromorphBrute
+  name: "brute"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphBrute
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphBrute
+    left arm:
+      part: LeftArmNecromorphBrute
+    right arm:
+      part: RightArmNecromorphBrute
+    left leg:
+      part: LeftLegNecromorphBrute
+    right leg:
+      part: RightLegNecromorphBrute
+
+- type: body
+  id: NecromorphExploder
+  name: "exploder"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphExploder
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphExploder
+    left arm:
+      part: LeftArmNecromorphExploder
+    right arm:
+      part: RightArmNecromorphExploder
+    left leg:
+      part: LeftLegNecromorphExploder
+    right leg:
+      part: RightLegNecromorphExploder
+
+- type: body
+  id: NecromorphExploderEnhanced
+  name: "enhanced exploder"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphExploderEnhanced
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphExploderEnhanced
+    left arm:
+      part: LeftArmNecromorphExploderEnhanced
+    right arm:
+      part: RightArmNecromorphExploderEnhanced
+    left leg:
+      part: LeftLegNecromorphExploderEnhanced
+    right leg:
+      part: RightLegNecromorphExploderEnhanced
+
+- type: body
+  id: NecromorphPuker
+  name: "puker"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphPuker
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphPuker
+    left arm:
+      part: LeftArmNecromorphPuker
+    right arm:
+      part: RightArmNecromorphPuker
+    left leg:
+      part: LeftLegNecromorphPuker
+    right leg:
+      part: RightLegNecromorphPuker
+
+- type: body
+  id: NecromorphSpitter
+  name: "spitter"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphSpitter
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphSpitter
+    left arm:
+      part: LeftArmNecromorphSpitter
+    right arm:
+      part: RightArmNecromorphSpitter
+    left leg:
+      part: LeftLegNecromorphSpitter
+    right leg:
+      part: RightLegNecromorphSpitter
+
+- type: body
+  id: NecromorphTwitcher
+  name: "twitcher"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphTwitcher
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphTwitcher
+    left arm:
+      part: LeftArmNecromorphTwitcher
+    right arm:
+      part: RightArmNecromorphTwitcher
+    left leg:
+      part: LeftLegNecromorphTwitcher
+    right leg:
+      part: RightLegNecromorphTwitcher
+
+- type: body
+  id: NecromorphTwitcherOracle
+  name: "oracle twitcher"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphTwitcherOracle
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphTwitcherOracle
+    left arm:
+      part: LeftArmNecromorphTwitcherOracle
+    right arm:
+      part: RightArmNecromorphTwitcherOracle
+    left leg:
+      part: LeftLegNecromorphTwitcherOracle
+    right leg:
+      part: RightLegNecromorphTwitcherOracle
+
+- type: body
+  id: NecromorphUbermorph
+  name: "ubermorph"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphUbermorph
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphUbermorph
+    left arm:
+      part: LeftArmNecromorphUbermorph
+    right arm:
+      part: RightArmNecromorphUbermorph
+    left leg:
+      part: LeftLegNecromorphUbermorph
+    right leg:
+      part: RightLegNecromorphUbermorph
+
+- type: body
+  id: NecromorphHunter
+  name: "hunter"
+  root: chest
+  slots:
+    chest:
+      part: ChestNecromorphHunter
+      connections:
+      - head
+      - left arm
+      - right arm
+      - left leg
+      - right leg
+    head:
+      part: HeadNecromorphHunter
+    left arm:
+      part: LeftArmNecromorphHunter
+    right arm:
+      part: RightArmNecromorphHunter
+    left leg:
+      part: LeftLegNecromorphHunter
+    right leg:
+      part: RightLegNecromorphHunter

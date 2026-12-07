@@ -681,6 +681,8 @@
   name: Solar's Best Hot Drinks
   description: Served boiling so it stays hot all shift!
   components:
+  - type: Biomass # Dumont
+    produce: 0.02
   - type: VendingMachine
     pack: HotDrinksMachineInventory
     dispenseOnHitChance: 0.25
@@ -730,6 +732,8 @@
   name: Robust Softdrinks
   description: A softdrink vendor provided by Robust Industries, LLC.
   components:
+  - type: Biomass # Dumont
+    produce: 0.02
   - type: VendingMachine
     pack: RobustSoftdrinksInventory
     dispenseOnHitChance: 0.25
@@ -1390,6 +1394,8 @@
   name: Getmore Chocolate Corp
   description: A snack machine courtesy of the Getmore Chocolate Corporation, based out of Mars.
   components:
+  - type: Biomass # Dumont
+    produce: 0.02
   - type: VendingMachine
     pack: GetmoreChocolateCorpInventory
     dispenseOnHitChance: 0.25
@@ -1809,6 +1815,8 @@
   name: Mr. Chang
   description: A self-serving Chinese food machine, for all your Chinese food needs.
   components:
+  - type: Biomass # Dumont
+    produce: 0.02
   - type: VendingMachine
     pack: ChangInventory
     dispenseOnHitChance: 0.25

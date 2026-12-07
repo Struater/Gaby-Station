@@ -1,0 +1,470 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  id: NecromorphMarker
+  name: Marker
+  description: A towering alien obelisk, its surface covered in strange symbols that seem to shift when you aren't looking.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _Dumont/Necromorph/marker.rsi
+    drawdepth: Overdoors
+    offset: 0, 2.5625
+    noRot: true
+    layers:
+    - state: dormant
+      map: [ "base" ]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.MarkerVisuals.Active:
+        base:
+          True: { state: active }
+          False: { state: dormant }
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1.45,-0.45,1.45,0.45"
+        density: 1000
+        mask:
+        - FullTileMask
+        layer:
+        - WallLayer
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 1
+    color: "#EC3232"
+  - type: AmbientSound
+    enabled: false
+    range: 20
+    volume: -2
+    sound:
+      path: /Audio/_Dumont/Necromorph/misc/markerthrob.ogg
+  - type: MarkerVision
+    range: 12
+  - type: NecromorphMarker
+    classes:
+    - Slasher
+    - SlasherEnhanced
+    - Leaper
+    - LeaperEnhanced
+    - Hopper
+    - Brute
+    - Exploder
+    - ExploderEnhanced
+    - Puker
+    - Spitter
+    - Twitcher
+    - TwitcherOracle
+    - Ubermorph
+    - Hunter
+    activationComponents:
+    - type: CorruptionNode
+      remaining: 49
+      range: 7
+      regrowDelay: 300
+  - type: GhostRole
+    name: ghost-role-information-signal-name
+    description: ghost-role-information-signal-description
+    rules: ghost-role-information-signal-rules
+    mindRoles:
+    - MindRoleNecromorphSignal
+  - type: GhostRoleMobSpawner
+    prototype: MobMarkerSignal
+    deleteOnSpawn: false
+    availableTakeovers: 9999
+
+- type: entity
+  abstract: true
+  id: BaseMobMarkerSignal
+  save: false
+  components:
+  - type: Sprite
+    drawdepth: Ghosts
+    noRot: true
+  - type: Visibility
+    layer: 2
+  - type: Eye
+    drawFov: false
+    drawLight: false
+    visMask:
+    - Normal
+    - Ghost
+  - type: ContentEye
+  - type: Input
+    context: "ghost"
+  - type: InputMover
+  - type: MovementIgnoreGravity
+  - type: Physics
+    bodyType: KinematicController
+    fixedRotation: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 15
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 6
+    baseSprintSpeed: 8
+  - type: Examiner
+    skipChecks: true
+  - type: Tag
+    tags:
+    - BypassInteractionRangeChecks
+  - type: Actions
+  - type: Alerts
+  - type: MindContainer
+  - type: CollectiveMind
+    defaultChannel: Necromind
+    channels:
+    - Necromind
+  - type: UserInterface
+    interfaces:
+      enum.MarkerUiKey.Jump:
+        type: SignalJumpBoundUserInterface
+      enum.MarkerUiKey.FalseSound:
+        type: FalseSoundBoundUserInterface
+      enum.MarkerUiKey.Marker:
+        type: MarkerBoundUserInterface
+  - type: MarkerSignal
+    falseSounds:
+    - sound: NecromorphSlasherAttack
+      name: false-sound-slasher-attack
+    - sound: NecromorphSlasherDeath
+      name: false-sound-slasher-death
+    - sound: NecromorphSlasherPain
+      name: false-sound-slasher-pain
+    - sound: NecromorphSlasherShout
+      name: false-sound-slasher-shout
+    - sound: NecromorphSlasherShoutLong
+      name: false-sound-slasher-shout-long
+    - sound: NecromorphSlasherSpeech
+      name: false-sound-slasher-speech
+    - sound: NecromorphLeaperFootstep
+      name: false-sound-leaper-footstep
+    - sound: NecromorphLeaperClimb
+      name: false-sound-leaper-climb
+    - sound: NecromorphLeaperPain
+      name: false-sound-leaper-pain
+    - sound: NecromorphLeaperDeath
+      name: false-sound-leaper-death
+    - sound: NecromorphLeaperAttack
+      name: false-sound-leaper-attack
+    - sound: NecromorphLeaperShout
+      name: false-sound-leaper-shout
+    - sound: NecromorphLeaperShoutLong
+      name: false-sound-leaper-shout-long
+    - sound: NecromorphLeaperSpeech
+      name: false-sound-leaper-speech
+    - sound: NecromorphPukerAttack
+      name: false-sound-puker-attack
+    - sound: NecromorphPukerDeath
+      name: false-sound-puker-death
+    - sound: NecromorphPukerPain
+      name: false-sound-puker-pain
+    - sound: NecromorphPukerShout
+      name: false-sound-puker-shout
+    - sound: NecromorphPukerShoutLong
+      name: false-sound-puker-shout-long
+    - sound: NecromorphPukerSpeech
+      name: false-sound-puker-speech
+    - sound: NecromorphSpitterAttack
+      name: false-sound-spitter-attack
+    - sound: NecromorphSpitterDeath
+      name: false-sound-spitter-death
+    - sound: NecromorphSpitterPain
+      name: false-sound-spitter-pain
+    - sound: NecromorphSpitterShout
+      name: false-sound-spitter-shout
+    - sound: NecromorphSpitterShoutLong
+      name: false-sound-spitter-shout-long
+    - sound: NecromorphSpitterSpeech
+      name: false-sound-spitter-speech
+    - sound: NecromorphBrutePain
+      name: false-sound-brute-pain
+    - sound: NecromorphBruteDeath
+      name: false-sound-brute-death
+    - sound: NecromorphBruteAttack
+      name: false-sound-brute-attack
+    - sound: NecromorphBruteShout
+      name: false-sound-brute-shout
+    - sound: NecromorphBruteShoutLong
+      name: false-sound-brute-shout-long
+    - sound: NecromorphBruteFootstep
+      name: false-sound-brute-footstep
+    - sound: NecromorphExploderAttack
+      name: false-sound-exploder-attack
+    - sound: NecromorphExploderDeath
+      name: false-sound-exploder-death
+    - sound: NecromorphExploderPain
+      name: false-sound-exploder-pain
+    - sound: NecromorphExploderShout
+      name: false-sound-exploder-shout
+    - sound: NecromorphExploderShoutLong
+      name: false-sound-exploder-shout-long
+    - sound: NecromorphExploderSpeech
+      name: false-sound-exploder-speech
+    - sound: NecromorphHunterAttack
+      name: false-sound-hunter-attack
+    - sound: NecromorphHunterPain
+      name: false-sound-hunter-pain
+    - sound: NecromorphHunterShout
+      name: false-sound-hunter-shout
+    - sound: NecromorphHunterShoutLong
+      name: false-sound-hunter-shout-long
+    - sound: NecromorphHunterSpeech
+      name: false-sound-hunter-speech
+    - sound: NecromorphHunterRegen
+      name: false-sound-hunter-regen
+    - sound: NecromorphTwitcherAttack
+      name: false-sound-twitcher-attack
+    - sound: NecromorphTwitcherDeath
+      name: false-sound-twitcher-death
+    - sound: NecromorphTwitcherPain
+      name: false-sound-twitcher-pain
+    - sound: NecromorphTwitcherShout
+      name: false-sound-twitcher-shout
+    - sound: NecromorphTwitcherShoutLong
+      name: false-sound-twitcher-shout-long
+    - sound: NecromorphTwitcherSpeech
+      name: false-sound-twitcher-speech
+    - sound: NecromorphUbermorphAttack
+      name: false-sound-ubermorph-attack
+    - sound: NecromorphUbermorphPain
+      name: false-sound-ubermorph-pain
+    - sound: NecromorphUbermorphShout
+      name: false-sound-ubermorph-shout
+    - sound: NecromorphUbermorphShoutLong
+      name: false-sound-ubermorph-shout-long
+    - sound: NecromorphUbermorphSpeech
+      name: false-sound-ubermorph-speech
+    - sound: NecromorphUbermorphRegen
+      name: false-sound-ubermorph-regen
+    - sound: NecromorphDividerAttack
+      name: false-sound-divider-attack
+    - sound: NecromorphDividerDeath
+      name: false-sound-divider-death
+    - sound: NecromorphDividerPain
+      name: false-sound-divider-pain
+    - sound: NecromorphDividerShout
+      name: false-sound-divider-shout
+    - sound: NecromorphDividerShoutLong
+      name: false-sound-divider-shout-long
+    - sound: NecromorphDividerSpeech
+      name: false-sound-divider-speech
+    - sound: NecromorphInfectorFootstep
+      name: false-sound-infector-footstep
+    - sound: NecromorphInfectorAttack
+      name: false-sound-infector-attack
+    - sound: NecromorphInfectorDeath
+      name: false-sound-infector-death
+    - sound: NecromorphInfectorPain
+      name: false-sound-infector-pain
+    - sound: NecromorphInfectorShout
+      name: false-sound-infector-shout
+    - sound: NecromorphInfectorShoutLong
+      name: false-sound-infector-shout-long
+    - sound: NecromorphTripodFootstep
+      name: false-sound-tripod-footstep
+    - sound: NecromorphTripodAttack
+      name: false-sound-tripod-attack
+    - sound: NecromorphTripodDeath
+      name: false-sound-tripod-death
+    - sound: NecromorphTripodPain
+      name: false-sound-tripod-pain
+    - sound: NecromorphTripodShout
+      name: false-sound-tripod-shout
+    - sound: NecromorphTripodShoutLong
+      name: false-sound-tripod-shout-long
+    - sound: NecromorphLurkerAttack
+      name: false-sound-lurker-attack
+    - sound: NecromorphLurkerClimb
+      name: false-sound-lurker-climb
+    - sound: NecromorphLurkerDeath
+      name: false-sound-lurker-death
+    - sound: NecromorphLurkerFootstep
+      name: false-sound-lurker-footstep
+    - sound: NecromorphLurkerPain
+      name: false-sound-lurker-pain
+    - sound: NecromorphLurkerShout
+      name: false-sound-lurker-shout
+    - sound: NecromorphLurkerShoutLong
+      name: false-sound-lurker-shout-long
+    - sound: NecromorphLurkerSpeech
+      name: false-sound-lurker-speech
+    - sound: NecromorphSlasherEnhancedAttack
+      name: false-sound-slasher-enhanced-attack
+    - sound: NecromorphSlasherEnhancedDeath
+      name: false-sound-slasher-enhanced-death
+    - sound: NecromorphSlasherEnhancedPain
+      name: false-sound-slasher-enhanced-pain
+    - sound: NecromorphSlasherEnhancedShout
+      name: false-sound-slasher-enhanced-shout
+    - sound: NecromorphSlasherEnhancedShoutLong
+      name: false-sound-slasher-enhanced-shout-long
+    - sound: NecromorphSlasherEnhancedSpeech
+      name: false-sound-slasher-enhanced-speech
+
+- type: entity
+  parent: BaseMobMarkerSignal
+  id: MobMarkerSignal
+  name: signal
+  description: A malevolent presence, watching.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Dumont/Necromorph/signal.rsi
+    layers:
+    - state: signal1
+      map: [ "random" ]
+  - type: RandomSprite
+    available:
+    - random:
+        signal1: ""
+        signal2: ""
+        signal3: ""
+        signal4: ""
+        signal5: ""
+        signal6: ""
+        signal7: ""
+        signal8: ""
+        signal9: ""
+        signal10: ""
+        signal11: ""
+        signal12: ""
+        signal13: ""
+        signal14: ""
+        signal15: ""
+        signal16: ""
+        signal17: ""
+        signal18: ""
+        signal19: ""
+        signal20: ""
+        signal21: ""
+        signal22: ""
+        signal23: ""
+        signal24: ""
+        signal25: ""
+  - type: MarkerSignal
+    dormantActions:
+    - ActionPsyScry
+    - ActionPsyAbsorb
+    - ActionPsyFalseSound
+    - ActionPsyFlicker
+    - ActionPsyMassFlicker
+    - ActionPsyTracer
+    - ActionPsyWhisper
+    - ActionPsyMeddle
+    - ActionPsyScrawl
+    - ActionPsyRune
+    - ActionPsyLock
+    - ActionSignalJump
+    - ActionSignalNecroqueue
+    - ActionSignalBecomeMaster
+    activeActions:
+    - ActionPsyScryActive
+    - ActionPsyAbsorb
+    - ActionPsyFalseSoundActive
+    - ActionPsyFlicker
+    - ActionPsyMassFlicker
+    - ActionPsyBlowout
+    - ActionPsyTracer
+    - ActionPsyWhisper
+    - ActionPsyMeddle
+    - ActionPsyScrawl
+    - ActionPsyRune
+    - ActionPsyLock
+    - ActionPlaceBranch
+    - ActionPlaceRoot
+    - ActionPlaceLamp
+    - ActionPlaceEye
+    - ActionPlaceCyst
+    - ActionPlaceSnare
+    - ActionSignalJump
+    - ActionSignalNecroqueue
+    - ActionSignalBecomeMaster
+
+- type: entity
+  parent: BaseMobMarkerSignal
+  id: MobMarkerMasterSignal
+  name: marker
+  description: The will of the marker itself.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Dumont/Necromorph/master_signal.rsi
+    state: master
+  - type: MarkerSignal
+    maxPsy: 4500
+    psyRegen: 3
+    dormantActions:
+    - ActionMarkerMenu
+    - ActionMarkerSpawn
+    - ActionPsyScryActive
+    - ActionPsyAbsorb
+    - ActionPsyFalseSoundActive
+    - ActionPsyFlicker
+    - ActionPsyMassFlicker
+    - ActionPsyBlowout
+    - ActionPsyTracer
+    - ActionPsyWhisper
+    - ActionPsyMeddle
+    - ActionPsyScrawl
+    - ActionPsyRune
+    - ActionPsyLock
+    - ActionPsyRepossess
+    - ActionPsyBiohazardLockdown
+    - ActionPlaceBranch
+    - ActionPlaceRoot
+    - ActionPlacePropagator
+    - ActionPlaceLamp
+    - ActionPlaceEye
+    - ActionPlaceCyst
+    - ActionPlaceSnare
+    - ActionPlaceMaw
+    - ActionPlaceNest
+    - ActionPlaceHarvester
+    - ActionSignalJump
+    - ActionSignalDowngrade
+    activeActions:
+    - ActionMarkerMenu
+    - ActionMarkerSpawn
+    - ActionPsyScryActive
+    - ActionPsyAbsorb
+    - ActionPsyFalseSoundActive
+    - ActionPsyFlicker
+    - ActionPsyMassFlicker
+    - ActionPsyBlowout
+    - ActionPsyTracer
+    - ActionPsyWhisper
+    - ActionPsyMeddle
+    - ActionPsyScrawl
+    - ActionPsyRune
+    - ActionPsyLock
+    - ActionPsyRepossess
+    - ActionPsyBiohazardLockdown
+    - ActionPlaceBranch
+    - ActionPlaceRoot
+    - ActionPlacePropagator
+    - ActionPlaceLamp
+    - ActionPlaceEye
+    - ActionPlaceCyst
+    - ActionPlaceSnare
+    - ActionPlaceMaw
+    - ActionPlaceNest
+    - ActionPlaceHarvester
+    - ActionSignalJump
+    - ActionSignalDowngrade
+  - type: MarkerMasterSignal

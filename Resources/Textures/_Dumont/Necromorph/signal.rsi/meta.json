@@ -1,0 +1,86 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from DS13-2.0 at https://github.com/DS-13-Dev-Team/DS13-2.0/blob/4c8813536f72a1e2efafb661b62821bb62a5a514/deadspace/icons/signals/eye.dmi",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "signal1"
+        },
+        {
+            "name": "signal2"
+        },
+        {
+            "name": "signal3"
+        },
+        {
+            "name": "signal4"
+        },
+        {
+            "name": "signal5"
+        },
+        {
+            "name": "signal6"
+        },
+        {
+            "name": "signal7"
+        },
+        {
+            "name": "signal8"
+        },
+        {
+            "name": "signal9"
+        },
+        {
+            "name": "signal10"
+        },
+        {
+            "name": "signal11"
+        },
+        {
+            "name": "signal12"
+        },
+        {
+            "name": "signal13"
+        },
+        {
+            "name": "signal14"
+        },
+        {
+            "name": "signal15"
+        },
+        {
+            "name": "signal16"
+        },
+        {
+            "name": "signal17"
+        },
+        {
+            "name": "signal18"
+        },
+        {
+            "name": "signal19"
+        },
+        {
+            "name": "signal20"
+        },
+        {
+            "name": "signal21"
+        },
+        {
+            "name": "signal22"
+        },
+        {
+            "name": "signal23"
+        },
+        {
+            "name": "signal24"
+        },
+        {
+            "name": "signal25"
+        }
+    ]
+}

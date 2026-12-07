@@ -1,0 +1,421 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphSlasher
+  name: slasher
+  description: The frontline soldier of the necromorph horde. While slow, the slasher's charge and dodge help it close the distance.
+  components:
+  - type: Necromorph
+    class: Slasher
+  - type: HumanoidAppearance
+    species: NecromorphSlasher
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0.25
+  - type: Body
+    prototype: NecromorphSlasher
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.72
+    baseSprintSpeed: 2.86
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 13
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphSlasherEnhanced
+  name: enhanced slasher
+  description: The frontline soldier of the necromorph horde. Slow when not charging, but its blade arms make for powerful melee attacks.
+  components:
+  - type: Necromorph
+    class: SlasherEnhanced
+  - type: HumanoidAppearance
+    species: NecromorphSlasherEnhanced
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0.25
+  - type: Body
+    prototype: NecromorphSlasherEnhanced
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      215: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.76
+    baseSprintSpeed: 2.94
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 20
+  - type: ExplosionResistance
+    damageCoefficient: 0.85
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphLeaper
+  name: leaper
+  description: A long range ambusher, the leaper can leap or gallop onto a victim, knock them down, and then tear them apart with its bladed tails and claws. Best at hit and run tactics.
+  components:
+  - type: Necromorph
+    class: Leaper
+  - type: HumanoidAppearance
+    species: NecromorphLeaper
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, -0.0625
+  - type: Body
+    prototype: NecromorphLeaper
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      110: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.76
+    baseSprintSpeed: 2.94
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 13
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphLeaperEnhanced
+  name: enhanced leaper
+  description: A long range ambusher, the leaper can leap on unsuspecting victims from afar, knock them down, and tear them apart with its bladed tail. Not good for prolonged combat though.
+  components:
+  - type: Necromorph
+    class: LeaperEnhanced
+  - type: HumanoidAppearance
+    species: NecromorphLeaperEnhanced
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, -0.0625
+  - type: Body
+    prototype: NecromorphLeaperEnhanced
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      195: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.76
+    baseSprintSpeed: 2.94
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 20
+  - type: ExplosionResistance
+    damageCoefficient: 0.85
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphHopper
+  name: hopper
+  description: A small ambush and flanking necromorph. Used as scouts and spies, these little monsters can easily hide under objects and scurry into vents. Fares very poorly against armored targets.
+  components:
+  - type: Necromorph
+    class: Hopper
+  - type: HumanoidAppearance
+    species: NecromorphHopper
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0
+  - type: Body
+    prototype: NecromorphHopper
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      65: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.17
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 8
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphBrute
+  name: brute
+  description: A powerful linebreaker and assault specialist, the brute can smash through almost any obstacle, and its tough frontal armor makes it perfect for assaulting entrenched positions. Very vulnerable to flanking attacks.
+  components:
+  - type: Necromorph
+    class: Brute
+  - type: HumanoidAppearance
+    species: NecromorphBrute
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0.5
+  - type: Body
+    prototype: NecromorphBrute
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      510: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.01
+    baseSprintSpeed: 1.69
+  - type: MeleeWeapon
+    attackRate: 0.4
+    damage:
+      types:
+        Slash: 26
+  - type: ExplosionResistance
+    damageCoefficient: 0.55
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphExploder
+  name: exploder
+  description: An expendable suicide bomber, the exploder's sole purpose is to go out in a blaze of glory, and hopefully take a few people with it.
+  components:
+  - type: Necromorph
+    class: Exploder
+  - type: HumanoidAppearance
+    species: NecromorphExploder
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0.25
+  - type: Body
+    prototype: NecromorphExploder
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.67
+    baseSprintSpeed: 2.78
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 6
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphExploderEnhanced
+  name: enhanced exploder
+  description: An expendable suicide bomber, the exploder's sole purpose is to go out in a blaze of glory, and hopefully take a few people with it.
+  components:
+  - type: Necromorph
+    class: ExploderEnhanced
+  - type: HumanoidAppearance
+    species: NecromorphExploderEnhanced
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0.0938, 0.3438
+  - type: Body
+    prototype: NecromorphExploderEnhanced
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      200: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.72
+    baseSprintSpeed: 2.86
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 13
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphPuker
+  name: puker
+  description: A flexible ranged necromorph who fights by dousing enemies in acid, and is effective at long ranges. Good for crowd control and direct firefights, but suffers greatly in melee combat.
+  components:
+  - type: Necromorph
+    class: Puker
+  - type: HumanoidAppearance
+    species: NecromorphPuker
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0.25
+  - type: Body
+    prototype: NecromorphPuker
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      125: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.72
+    baseSprintSpeed: 2.86
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 8.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.95
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphSpitter
+  name: spitter
+  description: A midline skirmisher with the ability to spit acid at medium range. Works best when accompanied by slashers to protect it from attacks. Weak and fragile in direct combat.
+  components:
+  - type: Necromorph
+    class: Spitter
+  - type: HumanoidAppearance
+    species: NecromorphSpitter
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: -0.125, 0.125
+  - type: Body
+    prototype: NecromorphSpitter
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      90: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.76
+    baseSprintSpeed: 2.94
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 11.5
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphTwitcher
+  name: twitcher
+  description: An elite soldier displaced in time, blinks around randomly and is difficult to hit. Charges extremely quickly.
+  components:
+  - type: Necromorph
+    class: Twitcher
+  - type: HumanoidAppearance
+    species: NecromorphTwitcher
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: -0.25, 0.25
+  - type: Body
+    prototype: NecromorphTwitcher
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      175: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.22
+    baseSprintSpeed: 3.7
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 13
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphTwitcherOracle
+  name: oracle twitcher
+  description: Extremely rare twitcher variant achieved by infecting an oracle operative.
+  components:
+  - type: Necromorph
+    class: TwitcherOracle
+  - type: HumanoidAppearance
+    species: NecromorphTwitcherOracle
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0.25, 0.5
+  - type: Body
+    prototype: NecromorphTwitcherOracle
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      210: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.17
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 20
+  - type: ExplosionResistance
+    damageCoefficient: 0.95
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphUbermorph
+  name: ubermorph
+  description: A juvenile hivemind. Constantly regenerating, a nigh-immortal leader of the necromorph army.
+  components:
+  - type: Necromorph
+    class: Ubermorph
+  - type: HumanoidAppearance
+    species: NecromorphUbermorph
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0.5469
+  - type: Body
+    prototype: NecromorphUbermorph
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      99999: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.94
+    baseSprintSpeed: 3.23
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 17.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.75
+
+- type: entity
+  parent: BaseMobNecromorph
+  id: MobNecromorphHunter
+  name: hunter
+  description: A rapidly regenerating vanguard, designed to lead the charge, suffer a glorious death, then get back up and do it again. Avoid fire though.
+  components:
+  - type: Necromorph
+    class: Hunter
+  - type: HumanoidAppearance
+    species: NecromorphHunter
+    skinColor: "#FFFFFF"
+  - type: Sprite
+    offset: 0, 0.5
+  - type: Body
+    prototype: NecromorphHunter
+    requiredLegs: 2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      275: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.72
+    baseSprintSpeed: 2.86
+  - type: MeleeWeapon
+    attackRate: 1.25
+    damage:
+      types:
+        Slash: 20

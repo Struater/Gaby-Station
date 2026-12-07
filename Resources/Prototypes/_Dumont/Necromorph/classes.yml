@@ -1,0 +1,99 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: necromorphClass
+  id: Slasher
+  entity: MobNecromorphSlasher
+  tier: 1
+  cost: 50
+  nestAllowed: true
+
+- type: necromorphClass
+  id: SlasherEnhanced
+  entity: MobNecromorphSlasherEnhanced
+  tier: 2
+  cost: 125
+  spentRequired: 680
+
+- type: necromorphClass
+  id: Leaper
+  entity: MobNecromorphLeaper
+  tier: 1
+  cost: 65
+  nestAllowed: true
+
+- type: necromorphClass
+  id: LeaperEnhanced
+  entity: MobNecromorphLeaperEnhanced
+  tier: 2
+  cost: 140
+  spentRequired: 680
+
+- type: necromorphClass
+  id: Hopper
+  entity: MobNecromorphHopper
+  cost: 38
+
+- type: necromorphClass
+  id: Brute
+  entity: MobNecromorphBrute
+  tier: 3
+  cost: 360
+  spentRequired: 950
+
+- type: necromorphClass
+  id: Exploder
+  entity: MobNecromorphExploder
+  tier: 1
+  cost: 75
+  nestAllowed: true
+
+- type: necromorphClass
+  id: ExploderEnhanced
+  entity: MobNecromorphExploderEnhanced
+  tier: 2
+  cost: 165
+  spentRequired: 850
+
+- type: necromorphClass
+  id: Puker
+  entity: MobNecromorphPuker
+  tier: 2
+  cost: 125
+  spentRequired: 680
+  nestAllowed: true
+
+- type: necromorphClass
+  id: Spitter
+  entity: MobNecromorphSpitter
+  tier: 1
+  cost: 45
+  nestAllowed: true
+
+- type: necromorphClass
+  id: Twitcher
+  entity: MobNecromorphTwitcher
+  tier: 1
+  cost: 150
+  spentRequired: 850
+
+- type: necromorphClass
+  id: TwitcherOracle
+  entity: MobNecromorphTwitcherOracle
+  tier: 2
+  cost: 210
+  spentRequired: 1200
+
+- type: necromorphClass
+  id: Ubermorph
+  entity: MobNecromorphUbermorph
+  tier: 4
+  cost: 800
+  spentRequired: 2000
+  spawnLimit: 1
+
+- type: necromorphClass
+  id: Hunter
+  entity: MobNecromorphHunter
+  tier: 3
+  cost: 400
+  spentRequired: 1200

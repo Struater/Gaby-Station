@@ -1,0 +1,876 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: markingPoints
+  id: MobNecromorphMarkingLimits
+  onlyWhitelisted: true
+  points: {}
+
+- type: species
+  id: NecromorphSlasher
+  name: species-name-necromorph-slasher
+  roundStart: false
+  prototype: MobNecromorphSlasher
+  sprites: MobNecromorphSlasherSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphSlasher
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphSlasherSprites
+  sprites:
+    Chest: MobNecromorphSlasherChest
+    Head: MobNecromorphSlasherHead
+    LArm: MobNecromorphSlasherLArm
+    RArm: MobNecromorphSlasherRArm
+    LLeg: MobNecromorphSlasherLLeg
+    RLeg: MobNecromorphSlasherRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphSlasherEnhanced
+  name: species-name-necromorph-slasher-enhanced
+  roundStart: false
+  prototype: MobNecromorphSlasherEnhanced
+  sprites: MobNecromorphSlasherEnhancedSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphSlasherEnhanced
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphSlasherEnhancedSprites
+  sprites:
+    Chest: MobNecromorphSlasherEnhancedChest
+    Head: MobNecromorphSlasherEnhancedHead
+    LArm: MobNecromorphSlasherEnhancedLArm
+    RArm: MobNecromorphSlasherEnhancedRArm
+    LLeg: MobNecromorphSlasherEnhancedLLeg
+    RLeg: MobNecromorphSlasherEnhancedRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherEnhancedChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherEnhancedHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherEnhancedLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherEnhancedRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherEnhancedLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSlasherEnhancedRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/slasher_enhanced.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphLeaper
+  name: species-name-necromorph-leaper
+  roundStart: false
+  prototype: MobNecromorphLeaper
+  sprites: MobNecromorphLeaperSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphLeaper
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphLeaperSprites
+  sprites:
+    Chest: MobNecromorphLeaperChest
+    Head: MobNecromorphLeaperHead
+    LArm: MobNecromorphLeaperLArm
+    RArm: MobNecromorphLeaperRArm
+    LLeg: MobNecromorphLeaperLLeg
+    RLeg: MobNecromorphLeaperRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphLeaperEnhanced
+  name: species-name-necromorph-leaper-enhanced
+  roundStart: false
+  prototype: MobNecromorphLeaperEnhanced
+  sprites: MobNecromorphLeaperEnhancedSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphLeaperEnhanced
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphLeaperEnhancedSprites
+  sprites:
+    Chest: MobNecromorphLeaperEnhancedChest
+    Head: MobNecromorphLeaperEnhancedHead
+    LArm: MobNecromorphLeaperEnhancedLArm
+    RArm: MobNecromorphLeaperEnhancedRArm
+    LLeg: MobNecromorphLeaperEnhancedLLeg
+    RLeg: MobNecromorphLeaperEnhancedRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperEnhancedChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperEnhancedHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperEnhancedLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperEnhancedRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperEnhancedLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphLeaperEnhancedRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/leaper_enhanced.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphHopper
+  name: species-name-necromorph-hopper
+  roundStart: false
+  prototype: MobNecromorphHopper
+  sprites: MobNecromorphHopperSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphHopper
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphHopperSprites
+  sprites:
+    Chest: MobNecromorphHopperChest
+    Head: MobNecromorphHopperHead
+    RArm: MobNecromorphHopperRArm
+    LLeg: MobNecromorphHopperLLeg
+    RLeg: MobNecromorphHopperRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHopperChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hopper.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHopperHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hopper.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHopperRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hopper.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHopperLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hopper.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHopperRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hopper.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphBrute
+  name: species-name-necromorph-brute
+  roundStart: false
+  prototype: MobNecromorphBrute
+  sprites: MobNecromorphBruteSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphBrute
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphBruteSprites
+  sprites:
+    Chest: MobNecromorphBruteChest
+    Head: MobNecromorphBruteHead
+    LArm: MobNecromorphBruteLArm
+    RArm: MobNecromorphBruteRArm
+    LLeg: MobNecromorphBruteLLeg
+    RLeg: MobNecromorphBruteRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphBruteChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphBruteHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphBruteLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphBruteRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphBruteLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphBruteRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/brute.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphExploder
+  name: species-name-necromorph-exploder
+  roundStart: false
+  prototype: MobNecromorphExploder
+  sprites: MobNecromorphExploderSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphExploder
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphExploderSprites
+  sprites:
+    Chest: MobNecromorphExploderChest
+    Head: MobNecromorphExploderHead
+    LArm: MobNecromorphExploderLArm
+    RArm: MobNecromorphExploderRArm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder.rsi
+    state: r_arm
+
+- type: species
+  id: NecromorphExploderEnhanced
+  name: species-name-necromorph-exploder-enhanced
+  roundStart: false
+  prototype: MobNecromorphExploderEnhanced
+  sprites: MobNecromorphExploderEnhancedSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphExploderEnhanced
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphExploderEnhancedSprites
+  sprites:
+    Chest: MobNecromorphExploderEnhancedChest
+    Head: MobNecromorphExploderEnhancedHead
+    LArm: MobNecromorphExploderEnhancedLArm
+    RArm: MobNecromorphExploderEnhancedRArm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderEnhancedChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder_enhanced.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderEnhancedHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder_enhanced.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderEnhancedLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder_enhanced.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphExploderEnhancedRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/exploder_enhanced.rsi
+    state: r_arm
+
+- type: species
+  id: NecromorphPuker
+  name: species-name-necromorph-puker
+  roundStart: false
+  prototype: MobNecromorphPuker
+  sprites: MobNecromorphPukerSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphPuker
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphPukerSprites
+  sprites:
+    Chest: MobNecromorphPukerChest
+    Head: MobNecromorphPukerHead
+    LArm: MobNecromorphPukerLArm
+    RArm: MobNecromorphPukerRArm
+    LLeg: MobNecromorphPukerLLeg
+    RLeg: MobNecromorphPukerRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphPukerChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphPukerHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphPukerLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphPukerRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphPukerLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphPukerRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/puker.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphSpitter
+  name: species-name-necromorph-spitter
+  roundStart: false
+  prototype: MobNecromorphSpitter
+  sprites: MobNecromorphSpitterSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphSpitter
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphSpitterSprites
+  sprites:
+    Chest: MobNecromorphSpitterChest
+    Head: MobNecromorphSpitterHead
+    LArm: MobNecromorphSpitterLArm
+    RArm: MobNecromorphSpitterRArm
+    LLeg: MobNecromorphSpitterLLeg
+    RLeg: MobNecromorphSpitterRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSpitterChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSpitterHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSpitterLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSpitterRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSpitterLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphSpitterRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/spitter.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphTwitcher
+  name: species-name-necromorph-twitcher
+  roundStart: false
+  prototype: MobNecromorphTwitcher
+  sprites: MobNecromorphTwitcherSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphTwitcher
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphTwitcherSprites
+  sprites:
+    Chest: MobNecromorphTwitcherChest
+    Head: MobNecromorphTwitcherHead
+    LArm: MobNecromorphTwitcherLArm
+    RArm: MobNecromorphTwitcherRArm
+    LLeg: MobNecromorphTwitcherLLeg
+    RLeg: MobNecromorphTwitcherRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphTwitcherOracle
+  name: species-name-necromorph-twitcher-oracle
+  roundStart: false
+  prototype: MobNecromorphTwitcherOracle
+  sprites: MobNecromorphTwitcherOracleSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphTwitcherOracle
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphTwitcherOracleSprites
+  sprites:
+    Chest: MobNecromorphTwitcherOracleChest
+    Head: MobNecromorphTwitcherOracleHead
+    LArm: MobNecromorphTwitcherOracleLArm
+    RArm: MobNecromorphTwitcherOracleRArm
+    LLeg: MobNecromorphTwitcherOracleLLeg
+    RLeg: MobNecromorphTwitcherOracleRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherOracleChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherOracleHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherOracleLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherOracleRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherOracleLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphTwitcherOracleRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/twitcher_oracle.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphUbermorph
+  name: species-name-necromorph-ubermorph
+  roundStart: false
+  prototype: MobNecromorphUbermorph
+  sprites: MobNecromorphUbermorphSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphUbermorph
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphUbermorphSprites
+  sprites:
+    Chest: MobNecromorphUbermorphChest
+    Head: MobNecromorphUbermorphHead
+    LArm: MobNecromorphUbermorphLArm
+    RArm: MobNecromorphUbermorphRArm
+    LLeg: MobNecromorphUbermorphLLeg
+    RLeg: MobNecromorphUbermorphRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphUbermorphChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphUbermorphHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphUbermorphLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphUbermorphRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphUbermorphLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphUbermorphRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/ubermorph.rsi
+    state: r_leg
+
+- type: species
+  id: NecromorphHunter
+  name: species-name-necromorph-hunter
+  roundStart: false
+  prototype: MobNecromorphHunter
+  sprites: MobNecromorphHunterSprites
+  markingLimits: MobNecromorphMarkingLimits
+  dollPrototype: MobNecromorphHunter
+  skinColoration: NoColor
+  naming: First
+  sexes:
+  - Unsexed
+
+- type: speciesBaseSprites
+  id: MobNecromorphHunterSprites
+  sprites:
+    Chest: MobNecromorphHunterChest
+    Head: MobNecromorphHunterHead
+    LArm: MobNecromorphHunterLArm
+    RArm: MobNecromorphHunterRArm
+    LLeg: MobNecromorphHunterLLeg
+    RLeg: MobNecromorphHunterRLeg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHunterChest
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+    state: chest
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHunterHead
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+    state: head
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHunterLArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+    state: l_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHunterRArm
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+    state: r_arm
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHunterLLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+    state: l_leg
+
+- type: humanoidBaseSprite
+  id: MobNecromorphHunterRLeg
+  matchSkin: false
+  baseSprite:
+    sprite: _Dumont/Mobs/Necromorphs/hunter.rsi
+    state: r_leg

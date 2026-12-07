@@ -100,6 +100,8 @@
   description: The HT-451, a torque rotation-based, waste disposal unit for small matter. This one seems remarkably clean.
   abstract: true
   components:
+  - type: Biomass # Dumont
+    produce: 0.02
   - type: Sprite
     sprite: Structures/Furniture/toilet.rsi
     layers:

@@ -33,6 +33,8 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: Biomass # Dumont
+    produce: 0.02
   - type: Pullable
   - type: Anchorable
   - type: Sprite

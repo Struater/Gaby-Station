@@ -1,0 +1,4 @@
+- files: [ "cyst_fire_1.ogg", "cyst_fire_2.ogg", "cyst_fire_3.ogg", "cyst_fire_4.ogg" ]
+  copyright: "Taken from DS13-2.0, converted to mono"
+  license: "CC-BY-SA-3.0"
+  source: "https://github.com/DS-13-Dev-Team/DS13-2.0/tree/4c8813536f72a1e2efafb661b62821bb62a5a514/deadspace/sound"

@@ -1,0 +1,97 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  abstract: true
+  parent: [ BaseMob, MobCombat, MobFlammable ]
+  id: BaseMobNecromorph
+  components:
+  - type: Sprite
+    noRot: true
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+  - type: Damageable
+    damageContainer: Biological
+  - type: MobState
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Dead
+  - type: RotationVisuals
+    defaultRotation: 90
+    horizontalRotation: 90
+  - type: StandingState
+  - type: Crawler
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 185
+        restitution: 0.0
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: CombatMode
+  - type: MeleeWeapon
+    angle: 0
+    animation: WeaponArcClaw
+    soundHit:
+      collection: AlienClaw
+    damage:
+      types:
+        Slash: 10
+  - type: NpcFactionMember
+    factions:
+    - Necromorph
+  - type: CollectiveMind
+    defaultChannel: Necromind
+    channels:
+    - Necromind
+  - type: ReplacementAccent
+    accent: necromorph
+  - type: Speech
+    speechVerb: LargeMob
+  - type: Puller
+    needsHands: false
+  - type: Prying
+    pryPowered: true
+    speedModifier: 0.5
+  - type: StatusEffects
+    allowed:
+    - Stun
+    - KnockedDown
+    - SlowedDown
+  - type: ZombieImmune
+  - type: Unrevivable
+  - type: Pullable
+  - type: SSDIndicator
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+    - FootstepSound
+  - type: ActionGrant
+    actions:
+    - ActionNecromorphEvacuate
+  - type: MarkerVision
+  - type: Examiner
+
+# just enough to keep shitmed happy, each class sets its own sprite and health
+- type: entity
+  abstract: true
+  parent: BasePart
+  id: PartNecromorphBase
+  components:
+  - type: BodyPart
+    species: Necromorph
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Blood
+        Quantity: 5

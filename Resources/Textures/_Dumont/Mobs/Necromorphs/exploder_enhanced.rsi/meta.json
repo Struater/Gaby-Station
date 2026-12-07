@@ -1,0 +1,30 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from DS13-2.0 at https://github.com/DS-13-Dev-Team/DS13-2.0/blob/4c8813536f72a1e2efafb661b62821bb62a5a514/deadspace/icons/necromorphs/exploder/exploder_enhanced.dmi",
+    "size": {
+        "x": 54,
+        "y": 54
+    },
+    "states": [
+        {
+            "name": "preview"
+        },
+        {
+            "name": "chest",
+            "directions": 4
+        },
+        {
+            "name": "head",
+            "directions": 4
+        },
+        {
+            "name": "l_arm",
+            "directions": 4
+        },
+        {
+            "name": "r_arm",
+            "directions": 4
+        }
+    ]
+}
